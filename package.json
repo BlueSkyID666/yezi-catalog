@@ -1,7 +1,7 @@
 {
-  "name": "z-store-catalog",
+  "name": "yezi-catalog",
   "version": "1.0.0",
-  "description": "The official open-source application catalog and manifest repository for Z-Store.",
+  "description": "The official open-source application catalog and manifest repository for YeZi.",
   "type": "module",
   "scripts": {
     "build": "node scripts/build-catalog.mjs",
@@ -12,7 +12,7 @@
     "validate": "node scripts/validate-catalog.mjs"
   },
   "keywords": [
-    "z-store",
+    "yezi",
     "catalog",
     "open-source",
     "app-store",

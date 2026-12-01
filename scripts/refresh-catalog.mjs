@@ -36,7 +36,7 @@ console.log(`📋 开始保鲜收录库，已载入 ${catalog.length} 款应用.
 
 const token = resolveGitHubToken();
 const headers = {
-  'User-Agent': 'ZStore-Catalog-Refresher/1.0.0',
+  'User-Agent': 'YeZi-Catalog-Refresher/1.0.0',
   'Accept': 'application/vnd.github.v3+json',
 };
 if (token) {

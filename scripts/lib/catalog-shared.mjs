@@ -1,7 +1,7 @@
 /**
  * catalog-shared.mjs
  *
- * Z-Store 目录脚本共享库：
+ * YeZi 目录脚本共享库：
  * 供 ingest-issue.mjs、build-catalog.mjs 与 refresh-catalog.mjs 复用，
  * 包含分类定义、图标探测评分器、平台标识符推断与 JSON 排版格式化。
  */
@@ -160,7 +160,7 @@ export function scoreIconCandidate(filePath, size, repoName) {
  */
 export async function verifyImageBytes(url, timeoutMs = 10000) {
   try {
-    const res = await fetch(url, { headers: { 'User-Agent': 'ZStore-Catalog/1.0' }, signal: AbortSignal.timeout(timeoutMs) });
+    const res = await fetch(url, { headers: { 'User-Agent': 'YeZi-Catalog/1.0' }, signal: AbortSignal.timeout(timeoutMs) });
     if (res.status !== 200) return null;
     const type = res.headers.get('content-type') || '';
     const isImage = type.startsWith('image/') || type.includes('octet-stream') || type.includes('svg');

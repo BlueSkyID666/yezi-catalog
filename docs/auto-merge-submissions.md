@@ -1,6 +1,6 @@
 # 收录申请自动化与门禁说明
 
-本文档说明 Z-Store 应用清单的现状架构与自动化流水线，供维护者和贡献者查阅。
+本文档说明 YeZi 应用清单的现状架构与自动化流水线，供维护者和贡献者查阅。
 
 ---
 
@@ -9,7 +9,7 @@
 仓库采用**「单应用真源拆分 + 自动编译汇总」**架构：
 
 - **真源**：`apps/<owner>/<repo>.json`（全小写路径），每个应用独立一个文件，PR 仅改动对应应用，互不冲突。
-- **汇总产物**：根目录 `catalog.json`，由 `scripts/build-catalog.mjs` 扫描 `apps/` **增量编译**生成（静态字段以 `apps/` 为准，已有条目的 `stars` / `forks` / `default_version` 从现有 `catalog.json` 保留），按 `added_at` 升序、同日按 `id` 字典序排列，供 Z-Store 客户端读取。因此每日 `refresh-catalog` 只需更新 `catalog.json`，无需改动 `apps/`。
+- **汇总产物**：根目录 `catalog.json`，由 `scripts/build-catalog.mjs` 扫描 `apps/` **增量编译**生成（静态字段以 `apps/` 为准，已有条目的 `stars` / `forks` / `default_version` 从现有 `catalog.json` 保留），按 `added_at` 升序、同日按 `id` 字典序排列，供 YeZi 客户端读取。因此每日 `refresh-catalog` 只需更新 `catalog.json`，无需改动 `apps/`。
 
 ---
 
@@ -17,7 +17,7 @@
 
 ### 路径 A：客户端 Issue 一键投稿（`issue-to-pr.yml`）
 
-Z-Store 客户端提交收录申请时，会生成正文包含 `### payload_json` 的 GitHub Issue：
+YeZi 客户端提交收录申请时，会生成正文包含 `### payload_json` 的 GitHub Issue：
 
 1. **解析与补齐**（`scripts/ingest-issue.mjs`）：
    - 提取 `payload_json`（单对象或数组，最多 50 条，正文上限 64 KB）；

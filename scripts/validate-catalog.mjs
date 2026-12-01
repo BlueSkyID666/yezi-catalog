@@ -4,7 +4,7 @@
  * validate-catalog.mjs
  *
  * 校验 catalog.json 数据规范与完整性：
- * 用于 PR 自动化检查，确保社区贡献的应用元数据符合 Z-Store 规范。
+ * 用于 PR 自动化检查，确保社区贡献的应用元数据符合 YeZi 规范。
  * 规则同时供 ingest-issue.mjs 在写入前复用（唯一真源）。
  */
 

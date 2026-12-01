@@ -1,6 +1,6 @@
 # 贡献指南 (Contributing Guide)
 
-感谢你关注并愿意为 **Z-Store** 生态贡献新的开源软件！
+感谢你关注并愿意为 **YeZi** 生态贡献新的开源软件！
 
 ---
 
@@ -89,11 +89,11 @@ node scripts/validate-catalog.mjs
 提交 Commit 并发起 PR：
 - Commit 信息建议形如：`feat(app): add <app-name>`；
 - PR 提交后，GitHub Actions 会自动运行格式校验；
-- 审核合并并完成 `catalog.json` 编译后，全网 Z-Store 客户端即可同步展示！
+- 审核合并并完成 `catalog.json` 编译后，全网 YeZi 客户端即可同步展示！
 
 ### 5. 通过 Issue 提交（客户端一键收录）
 
-Z-Store 客户端「提交收录申请」会打开一个预填 Issue，正文包含 `### payload_json`。仓库的 `issue-to-pr.yml` 会自动：
+YeZi 客户端「提交收录申请」会打开一个预填 Issue，正文包含 `### payload_json`。仓库的 `issue-to-pr.yml` 会自动：
 
 1. 解析 payload，并从 GitHub API 补齐 stars / forks / license / 最新版本；
 2. 缺 `platforms` / `identifiers` 时从最新 Release 资产推断，缺图标时自动探测；

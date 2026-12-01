@@ -1,12 +1,12 @@
-# Z-Store Catalog
+# YeZi Catalog
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/superMC5657/z-store/main/src-tauri/icons/128x128.png" width="96" height="96" alt="Z-Store Logo" />
+  <img src="https://raw.githubusercontent.com/superMC5657/yezi/main/src-tauri/icons/128x128.png" width="96" height="96" alt="YeZi Logo" />
 </p>
 
 <p align="center">
-  <b>Z-Store 官方开源应用收录清单与生态数据仓库</b><br>
-  Official Open-Source Application Catalog & Manifest Repository for <a href="https://github.com/superMC5657/z-store">Z-Store</a>.
+  <b>YeZi 官方开源应用收录清单与生态数据仓库</b><br>
+  Official Open-Source Application Catalog & Manifest Repository for <a href="https://github.com/superMC5657/yezi">YeZi</a>.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 📖 简介 (Introduction)
 
-本仓库是 [Z-Store](https://github.com/superMC5657/z-store)（基于 Tauri 2 + Rust 的跨平台开源应用商店）的官方数据源仓库。
+本仓库是 [YeZi](https://github.com/superMC5657/yezi)（基于 Tauri 2 + Rust 的跨平台开源应用商店）的官方数据源仓库。
 
 参照成熟包管理器（如 Homebrew Cask、Winget-pkgs、Scoop Bucket）的工程实践，我们将**生态内容数据**与**客户端运行时引擎**彻底解耦。本仓库负责：
 - 集中收录与维护全球优秀的开源软件；
@@ -79,7 +79,7 @@
 
 ## 🤝 贡献收录 (Contributing)
 
-欢迎开源软件作者或社区爱好者向 Z-Store 提交优秀的开源软件！
+欢迎开源软件作者或社区爱好者向 YeZi 提交优秀的开源软件！
 
 详细提交流程与规范请参阅：👉 [CONTRIBUTING.md](./CONTRIBUTING.md)
 
@@ -88,7 +88,7 @@
 ## 📁 目录结构 (Directory Layout)
 
 ```text
-z-store-catalog/
+yezi-catalog/
 ├── apps/                  # 【唯一真源】按 <owner>/<repo>.json 拆分的独立应用清单，PR 只改对应文件
 ├── scripts/               # 维护脚本（编译、校验、Issue 入库、定时保鲜）与单元测试
 │   └── lib/               # 共享核心库（分类定义、图标探测评分、平台推断、JSON 格式化）

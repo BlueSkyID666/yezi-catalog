@@ -147,7 +147,7 @@ function parseArgs(argv) {
 
 function apiHeaders() {
   const headers = {
-    'User-Agent': 'ZStore-Issue-Ingest/1.0',
+    'User-Agent': 'YeZi-Issue-Ingest/1.0',
     Accept: 'application/vnd.github+json',
   };
   const token = resolveGitHubToken();
@@ -518,7 +518,7 @@ async function inspectImage(url, headers) {
 
   try {
     const res = await fetch(url, {
-      headers: { 'User-Agent': 'ZStore-Catalog/1.0' },
+      headers: { 'User-Agent': 'YeZi-Catalog/1.0' },
       signal: AbortSignal.timeout(12000),
     });
     if (res.status !== 200) return { ok: false, reason: `HTTP ${res.status}` };
