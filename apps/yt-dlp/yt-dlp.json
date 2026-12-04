@@ -1,0 +1,28 @@
+{
+  "id": "yt-dlp/yt-dlp",
+  "name": "yt-dlp",
+  "owner": "yt-dlp",
+  "repo": "yt-dlp",
+  "icon": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/devscripts/logo.ico",
+  "icon_bg": "linear-gradient(135deg, #0284c7, #0369a1)",
+  "description": "功能极其强大的开源音视频命令行下载工具，支持上千个视频网站与高清格式提取。",
+  "description_en": "A feature-rich command-line audio/video downloader",
+  "category": "network",
+  "category_name": "网络工具",
+  "aliases": ["yt-dlp", "youtube-dl", "视频下载", "音频下载", "下载器"],
+  "default_version": "2026.11.23",
+  "added_at": "2026-12-04",
+  "license": "Unlicense",
+  "stars": 212697,
+  "forks": 18873,
+  "is_verified": true,
+  "homepage": "https://github.com/yt-dlp/yt-dlp",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["yt-dlp.exe"],
+    "linux": ["yt-dlp"],
+    "macos": ["yt-dlp"],
+    "android": [],
+    "ios": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "zeroclaw-labs/zeroclaw",
+  "name": "ZeroClaw",
+  "owner": "zeroclaw-labs",
+  "repo": "zeroclaw",
+  "icon": "https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/apps/tauri/icons/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "使用 Rust 打造的轻量高安全多智能体运行时与终端 TUI，支持沙箱隔离、MCP 协议与低内存长驻运行。",
+  "description_en": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["zeroclaw", "rust agent", "ai运行时", "tui", "沙箱agent"],
+  "default_version": "v0.9.0",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 33674,
+  "forks": 5068,
+  "is_verified": true,
+  "homepage": "https://www.zeroclaw.com/",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "identifiers": {
+    "windows": ["zeroclaw.exe"],
+    "linux": ["zeroclaw"],
+    "macos": ["zeroclaw"],
+    "android": ["zeroclaw"],
+    "ios": []
+  }
+}

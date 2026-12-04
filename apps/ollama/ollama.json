@@ -1,0 +1,28 @@
+{
+  "id": "ollama/ollama",
+  "name": "Ollama",
+  "owner": "ollama",
+  "repo": "ollama",
+  "icon": "https://cdn.simpleicons.org/ollama",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "广受欢迎的本地大语言模型运行引擎与桌面客户端，一条命令即可在本地高速部署并运行开源大模型。",
+  "description_en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["ollama", "本地大模型", "llm运行", "ai模型", "推理引擎"],
+  "default_version": "v0.40.20",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 189028,
+  "forks": 19376,
+  "is_verified": true,
+  "homepage": "https://ollama.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["ollama.exe", "ollama app.exe"],
+    "linux": ["ollama"],
+    "macos": ["Ollama.app", "ollama"],
+    "android": [],
+    "ios": []
+  }
+}

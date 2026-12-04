@@ -1,0 +1,28 @@
+{
+  "id": "vnotex/vnote",
+  "name": "VNote",
+  "owner": "vnotex",
+  "repo": "vnote",
+  "icon": "https://avatars.githubusercontent.com/vnotex",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "舒适高效的本地开源 Markdown 笔记管理平台，支持多标签页、大纲导航、知识库管理与跨平台同步。",
+  "description_en": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["vnote", "markdown", "笔记", "知识库", "文档管理"],
+  "default_version": "v4.15.2",
+  "added_at": "2026-12-04",
+  "license": "LGPL-3.0",
+  "stars": 13079,
+  "forks": 1297,
+  "is_verified": true,
+  "homepage": "https://docs.vnote.fun",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["vnote.exe"],
+    "linux": ["vnote"],
+    "macos": ["VNote.app"],
+    "android": [],
+    "ios": []
+  }
+}

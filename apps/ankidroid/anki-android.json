@@ -1,0 +1,28 @@
+{
+  "id": "ankidroid/anki-android",
+  "name": "AnkiDroid",
+  "owner": "ankidroid",
+  "repo": "Anki-Android",
+  "icon": "https://cdn.simpleicons.org/anki",
+  "icon_bg": "linear-gradient(135deg, #0d9488, #0f766e)",
+  "description": "Android 平台广受欢迎的开源间隔重复记忆卡片（Flashcards）高效学习工具。",
+  "description_en": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
+  "category": "reading",
+  "category_name": "阅读学习",
+  "aliases": ["ankidroid", "anki", "背单词", "记忆卡片", "闪卡"],
+  "default_version": "v2.25.3",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 12380,
+  "forks": 3085,
+  "is_verified": true,
+  "homepage": "https://github.com/ankidroid/Anki-Android",
+  "platforms": ["android"],
+  "identifiers": {
+    "windows": [],
+    "linux": [],
+    "macos": [],
+    "android": ["com.ichi2.anki"],
+    "ios": []
+  }
+}

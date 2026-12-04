@@ -1,0 +1,28 @@
+{
+  "id": "shadps4-emu/shadps4",
+  "name": "shadPS4",
+  "owner": "shadps4-emu",
+  "repo": "shadPS4",
+  "icon": "https://raw.githubusercontent.com/shadps4-emu/shadPS4/main/src/resources/shadps4.png",
+  "icon_bg": "linear-gradient(135deg, #e11d48, #be123c)",
+  "description": "采用 C++ 编写的跨平台开源 PlayStation 4（PS4）游戏模拟器，进展迅速且支持桌面三端。",
+  "description_en": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
+  "category": "games",
+  "category_name": "休闲游戏",
+  "aliases": ["shadps4", "ps4模拟器", "模拟器", "playstation"],
+  "default_version": "v.0.21.0",
+  "added_at": "2026-12-04",
+  "license": "GPL-2.0",
+  "stars": 34445,
+  "forks": 2946,
+  "is_verified": true,
+  "homepage": "https://shadps4.net/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["shadPS4.exe"],
+    "linux": ["shadPS4"],
+    "macos": ["shadPS4.app"],
+    "android": [],
+    "ios": []
+  }
+}

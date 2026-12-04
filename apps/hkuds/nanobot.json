@@ -1,0 +1,28 @@
+{
+  "id": "hkuds/nanobot",
+  "name": "NanoBot",
+  "owner": "HKUDS",
+  "repo": "nanobot",
+  "icon": "https://raw.githubusercontent.com/HKUDS/nanobot/main/webui/public/brand/nanobot_icon_512.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "超轻量级、MCP 优先的开源个人 AI 智能体与终端 TUI 工具，低资源占用即可完成自动化工具调用与多渠道交互。",
+  "description_en": "Your lightweight open-source personal agent.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["nanobot", "ai agent", "tui", "mcp", "轻量agent"],
+  "default_version": "v0.4.2",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 50535,
+  "forks": 8799,
+  "is_verified": true,
+  "homepage": "https://nanobot.wiki",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["nanobot-tui.exe", "nanobot.exe"],
+    "linux": ["nanobot-tui", "nanobot"],
+    "macos": ["nanobot-tui", "nanobot"],
+    "android": [],
+    "ios": []
+  }
+}

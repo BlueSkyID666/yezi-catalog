@@ -1,0 +1,28 @@
+{
+  "id": "helix-editor/helix",
+  "name": "Helix",
+  "owner": "helix-editor",
+  "repo": "helix",
+  "icon": "https://cdn.simpleicons.org/helix",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "使用 Rust 编写的后现代模态终端代码编辑器，开箱内置 Tree-sitter 与 LSP 支持。",
+  "description_en": "A post-modern modal text editor.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["helix", "hx", "vim替代", "终端编辑器", "代码编辑器"],
+  "default_version": "25.07.1",
+  "added_at": "2026-12-04",
+  "license": "MPL-2.0",
+  "stars": 47214,
+  "forks": 3985,
+  "is_verified": true,
+  "homepage": "https://helix-editor.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["hx.exe"],
+    "linux": ["hx"],
+    "macos": ["hx"],
+    "android": [],
+    "ios": []
+  }
+}

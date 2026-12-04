@@ -1,0 +1,28 @@
+{
+  "id": "bambulab/bambustudio",
+  "name": "Bambu Studio",
+  "owner": "bambulab",
+  "repo": "BambuStudio",
+  "icon": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/images/BambuStudio.svg",
+  "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
+  "description": "拓竹开源跨平台 3D 打印切片软件，具备直观的工作流与精细参数控制，适合主流桌面 3D 打印机。",
+  "description_en": "PC Software for BambuLab and other 3D printers",
+  "category": "graphics",
+  "category_name": "图形创作",
+  "aliases": ["bambustudio", "bambu studio", "拓竹", "3d打印", "切片软件"],
+  "default_version": "v02.09.02.62",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 5410,
+  "forks": 1204,
+  "is_verified": true,
+  "homepage": "https://bambulab.com/en/download/studio",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["bambu-studio.exe"],
+    "linux": ["bambu-studio"],
+    "macos": ["BambuStudio.app"],
+    "android": [],
+    "ios": []
+  }
+}

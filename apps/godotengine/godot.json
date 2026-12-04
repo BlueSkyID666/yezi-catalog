@@ -1,0 +1,28 @@
+{
+  "id": "godotengine/godot",
+  "name": "Godot Engine",
+  "owner": "godotengine",
+  "repo": "godot",
+  "icon": "https://raw.githubusercontent.com/godotengine/godot/master/editor/icons/Logo.svg",
+  "icon_bg": "linear-gradient(135deg, #e11d48, #be123c)",
+  "description": "功能全面、社区繁荣的开源跨平台 2D 与 3D 游戏引擎，轻量高效且完全免版税。",
+  "description_en": "Godot Engine – Multi-platform 2D and 3D game engine",
+  "category": "games",
+  "category_name": "休闲游戏",
+  "aliases": ["godot", "游戏引擎", "2d引擎", "3d引擎", "独立游戏"],
+  "default_version": "4.7.2-stable",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 121422,
+  "forks": 27779,
+  "is_verified": true,
+  "homepage": "https://godotengine.org",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "identifiers": {
+    "windows": ["Godot.exe"],
+    "linux": ["godot"],
+    "macos": ["Godot.app"],
+    "android": ["org.godotengine.editor.v4"],
+    "ios": []
+  }
+}

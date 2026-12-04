@@ -1,0 +1,28 @@
+{
+  "id": "storytold/pdfcraft",
+  "name": "PdfCraft",
+  "owner": "storytold",
+  "repo": "pdfcraft",
+  "icon": "https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/pdfcraft.svg",
+  "icon_bg": "linear-gradient(135deg, #0d9488, #0f766e)",
+  "description": "纯 Rust 从零打造的轻量高性能开源 PDF 阅读与批注编辑工具，支持表单与文档处理。",
+  "description_en": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+  "category": "reading",
+  "category_name": "阅读学习",
+  "aliases": ["pdfcraft", "pdf阅读器", "pdf编辑", "rust", "文档阅读"],
+  "default_version": "v0.23.2",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 22486,
+  "forks": 7940,
+  "is_verified": true,
+  "homepage": "https://getartcraft.com/apps/pdfcraft",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["pdfcraft.exe"],
+    "linux": ["pdfcraft"],
+    "macos": ["PdfCraft.app"],
+    "android": [],
+    "ios": []
+  }
+}

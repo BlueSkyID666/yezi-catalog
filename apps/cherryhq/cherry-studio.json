@@ -1,0 +1,28 @@
+{
+  "id": "cherryhq/cherry-studio",
+  "name": "Cherry Studio",
+  "owner": "CherryHQ",
+  "repo": "cherry-studio",
+  "icon": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/build/icon.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "集多模型对话、MCP 工具、本地知识库与 AI 助手于一体的跨平台开源桌面工作台。",
+  "description_en": "Your AI workspace for models, agents, and productivity.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["cherry studio", "cherrystudio", "ai客户端", "mcp", "大模型"],
+  "default_version": "v2.2.6",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 54099,
+  "forks": 5319,
+  "is_verified": true,
+  "homepage": "https://cherryai.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Cherry Studio.exe"],
+    "linux": ["cherry-studio"],
+    "macos": ["Cherry Studio.app"],
+    "android": [],
+    "ios": []
+  }
+}

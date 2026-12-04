@@ -1,0 +1,28 @@
+{
+  "id": "janhq/jan",
+  "name": "Jan",
+  "owner": "janhq",
+  "repo": "jan",
+  "icon": "https://raw.githubusercontent.com/janhq/jan/main/src-tauri/icons-macos/icon.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "100% 离线优先的开源本地 AI 对话桌面应用，零配置运行开源大模型，ChatGPT 替代品。",
+  "description_en": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["jan", "chatgpt替代", "本地ai", "ollama", "llm"],
+  "default_version": "v0.8.8",
+  "added_at": "2026-12-04",
+  "license": "NOASSERTION",
+  "stars": 46383,
+  "forks": 3318,
+  "is_verified": true,
+  "homepage": "https://jan.ai/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Jan.exe"],
+    "linux": ["jan"],
+    "macos": ["Jan.app"],
+    "android": [],
+    "ios": []
+  }
+}

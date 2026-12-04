@@ -1,0 +1,28 @@
+{
+  "id": "predidit/kazumi",
+  "name": "Kazumi",
+  "owner": "Predidit",
+  "repo": "Kazumi",
+  "icon": "https://raw.githubusercontent.com/Predidit/Kazumi/main/web/icons/Icon-maskable-512.png",
+  "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
+  "description": "基于自定义规则的跨平台开源番剧采集与弹幕播放器，支持多端追番与超分辨率播放。",
+  "description_en": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+  "category": "media",
+  "category_name": "影音播放",
+  "aliases": ["kazumi", "番剧", "弹幕播放器", "追番", "动漫"],
+  "default_version": "2.4.7",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 45095,
+  "forks": 1572,
+  "is_verified": true,
+  "homepage": "https://kazumi.app",
+  "platforms": ["windows", "macos", "linux", "android", "ios"],
+  "identifiers": {
+    "windows": ["kazumi.exe"],
+    "linux": ["kazumi"],
+    "macos": ["Kazumi.app"],
+    "android": ["com.predidit.kazumi"],
+    "ios": ["com.predidit.kazumi"]
+  }
+}

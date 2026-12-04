@@ -1,0 +1,28 @@
+{
+  "id": "fatedier/frp",
+  "name": "frp",
+  "owner": "fatedier",
+  "repo": "frp",
+  "icon": "https://raw.githubusercontent.com/fatedier/frp/dev/web/frpc/src/assets/icons/logo.svg",
+  "icon_bg": "linear-gradient(135deg, #4f46e5, #3730a3)",
+  "description": "高性能开源反向代理与内网穿透工具，支持 TCP/UDP/HTTP/HTTPS 等多种协议安全暴露内网服务。",
+  "description_en": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+  "category": "ops",
+  "category_name": "运维部署",
+  "aliases": ["frp", "frpc", "frps", "内网穿透", "反向代理"],
+  "default_version": "v0.72.0",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 110993,
+  "forks": 15346,
+  "is_verified": true,
+  "homepage": "https://github.com/fatedier/frp",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "identifiers": {
+    "windows": ["frpc.exe", "frps.exe"],
+    "linux": ["frpc", "frps"],
+    "macos": ["frpc", "frps"],
+    "android": ["frpc"],
+    "ios": []
+  }
+}

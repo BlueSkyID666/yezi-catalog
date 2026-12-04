@@ -1,0 +1,28 @@
+{
+  "id": "marktext/marktext",
+  "name": "MarkText",
+  "owner": "marktext",
+  "repo": "marktext",
+  "icon": "https://raw.githubusercontent.com/marktext/marktext/develop/packages/desktop/build/icons/512x512/marktext.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "简洁优雅的所见即所得开源 Markdown 编辑器，支持实时预览、数学公式与主题切换。",
+  "description_en": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["marktext", "markdown", "typora替代", "md编辑器", "笔记"],
+  "default_version": "v0.24.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 64639,
+  "forks": 4798,
+  "is_verified": true,
+  "homepage": "https://www.marktext.me",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["MarkText.exe"],
+    "linux": ["marktext"],
+    "macos": ["MarkText.app"],
+    "android": [],
+    "ios": []
+  }
+}

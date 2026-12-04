@@ -1,0 +1,28 @@
+{
+  "id": "stirling-tools/stirling-pdf",
+  "name": "Stirling PDF",
+  "owner": "Stirling-Tools",
+  "repo": "Stirling-PDF",
+  "icon": "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/frontend/src-tauri/icons/ios/AppIcon-512@2x.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "本地运行的全能型开源 PDF 工具箱，支持合并拆分、格式转换、OCR、签名与加密。",
+  "description_en": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["stirling", "pdf", "pdf工具", "ocr", "pdf合并"],
+  "default_version": "v3.5.0",
+  "added_at": "2026-12-04",
+  "license": "NOASSERTION",
+  "stars": 98045,
+  "forks": 9336,
+  "is_verified": true,
+  "homepage": "https://stirling.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Stirling-PDF.exe"],
+    "linux": ["stirling-pdf"],
+    "macos": ["Stirling-PDF.app"],
+    "android": [],
+    "ios": []
+  }
+}

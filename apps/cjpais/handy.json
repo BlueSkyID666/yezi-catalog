@@ -1,0 +1,28 @@
+{
+  "id": "cjpais/handy",
+  "name": "Handy",
+  "owner": "cjpais",
+  "repo": "Handy",
+  "icon": "https://raw.githubusercontent.com/cjpais/Handy/main/src-tauri/icons/icon.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "完全免费开源的离线 AI 语音转文字桌面应用，基于本地语音识别模型实现跨平台全局快捷键听写输入。",
+  "description_en": "A free, open source, and extensible speech-to-text application that works completely offline.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["handy", "语音转文字", "语音输入", "离线stt", "whisper"],
+  "default_version": "v0.10.2",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 41334,
+  "forks": 3893,
+  "is_verified": true,
+  "homepage": "https://handy.computer",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Handy.exe"],
+    "linux": ["handy"],
+    "macos": ["Handy.app"],
+    "android": [],
+    "ios": []
+  }
+}

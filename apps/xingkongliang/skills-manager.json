@@ -1,0 +1,28 @@
+{
+  "id": "xingkongliang/skills-manager",
+  "name": "Skills Manager",
+  "owner": "xingkongliang",
+  "repo": "skills-manager",
+  "icon": "https://raw.githubusercontent.com/xingkongliang/skills-manager/main/src-tauri/icons/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "轻量级开源 Agent Skills 桌面管理与同步工具，支持在 Claude Code、Codex、Cursor 等 50 余款 AI 编程助手间统一同步技能库。",
+  "description_en": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["skills-manager", "agent skills", "skill管理", "技能管理", "mcp"],
+  "default_version": "v1.44.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 7935,
+  "forks": 654,
+  "is_verified": true,
+  "homepage": "https://skillsmanager.dev",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["skills-manager.exe", "skills-manager-cli.exe"],
+    "linux": ["skills-manager", "skills-manager-cli"],
+    "macos": ["Skills Manager.app", "skills-manager-cli"],
+    "android": [],
+    "ios": []
+  }
+}

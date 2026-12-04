@@ -1,0 +1,28 @@
+{
+  "id": "hmcl-dev/hmcl",
+  "name": "HMCL",
+  "owner": "HMCL-dev",
+  "repo": "HMCL",
+  "icon": "https://raw.githubusercontent.com/HMCL-dev/HMCL/main/HMCL/src/main/resources/assets/img/icon.png",
+  "icon_bg": "linear-gradient(135deg, #e11d48, #be123c)",
+  "description": "经典且强大的开源跨平台 Minecraft（我的世界）启动器，支持 Mod、整合包与多账号登录。",
+  "description_en": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
+  "category": "games",
+  "category_name": "休闲游戏",
+  "aliases": ["hmcl", "minecraft", "我的世界", "游戏启动器", "mc启动器"],
+  "default_version": "v3.17.3",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 11134,
+  "forks": 1302,
+  "is_verified": true,
+  "homepage": "https://hmcl.huangyuhui.net",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["HMCL.exe"],
+    "linux": ["hmcl"],
+    "macos": ["HMCL.app"],
+    "android": [],
+    "ios": []
+  }
+}

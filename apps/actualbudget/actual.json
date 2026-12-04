@@ -1,0 +1,28 @@
+{
+  "id": "actualbudget/actual",
+  "name": "Actual",
+  "owner": "actualbudget",
+  "repo": "actual",
+  "icon": "https://raw.githubusercontent.com/actualbudget/actual/master/packages/desktop-electron/icons/icon.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "本地优先、隐私安全的开源个人记账与预算管理桌面软件，支持多账户与报表分析。",
+  "description_en": "A local-first personal finance app",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["actual", "actualbudget", "记账", "预算管理", "个人财务"],
+  "default_version": "v26.12.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 30639,
+  "forks": 3436,
+  "is_verified": true,
+  "homepage": "https://actualbudget.org",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Actual.exe"],
+    "linux": ["actual"],
+    "macos": ["Actual.app"],
+    "android": [],
+    "ios": []
+  }
+}

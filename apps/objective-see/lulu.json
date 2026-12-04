@@ -1,0 +1,28 @@
+{
+  "id": "objective-see/lulu",
+  "name": "LuLu",
+  "owner": "objective-see",
+  "repo": "LuLu",
+  "icon": "https://raw.githubusercontent.com/objective-see/LuLu/master/LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+  "icon_bg": "linear-gradient(135deg, #059669, #047857)",
+  "description": "免费开源的 macOS 出站连接防火墙，实时监控并拦截未知应用的后台联网行为。",
+  "description_en": "LuLu is the free open-source macOS firewall",
+  "category": "security",
+  "category_name": "安全加密",
+  "aliases": ["lulu", "防火墙", "macos防火墙", "网络安全", "流量监控"],
+  "default_version": "v4.6.0",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 13765,
+  "forks": 639,
+  "is_verified": true,
+  "homepage": "https://objective-see.org/products/lulu.html",
+  "platforms": ["macos"],
+  "identifiers": {
+    "windows": [],
+    "linux": [],
+    "macos": ["LuLu.app"],
+    "android": [],
+    "ios": []
+  }
+}

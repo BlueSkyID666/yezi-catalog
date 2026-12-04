@@ -1,0 +1,28 @@
+{
+  "id": "siddharthvaddem/openscreen",
+  "name": "Openscreen",
+  "owner": "siddharthvaddem",
+  "repo": "openscreen",
+  "icon": "https://raw.githubusercontent.com/siddharthvaddem/openscreen/main/public/openscreen.png",
+  "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
+  "description": "免费开源的演示录屏制作工具（Screen Studio 替代），支持自动平滑缩放与镜头聚焦效果。",
+  "description_en": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
+  "category": "media",
+  "category_name": "影音播放",
+  "aliases": ["openscreen", "screen studio替代", "录屏", "演示视频", "屏幕录制"],
+  "default_version": "v1.5.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 40039,
+  "forks": 3269,
+  "is_verified": true,
+  "homepage": "https://github.com/siddharthvaddem/openscreen",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Openscreen.exe"],
+    "linux": ["openscreen"],
+    "macos": ["Openscreen.app"],
+    "android": [],
+    "ios": []
+  }
+}

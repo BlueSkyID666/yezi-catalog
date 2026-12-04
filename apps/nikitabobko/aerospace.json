@@ -1,0 +1,28 @@
+{
+  "id": "nikitabobko/aerospace",
+  "name": "AeroSpace",
+  "owner": "nikitabobko",
+  "repo": "AeroSpace",
+  "icon": "https://raw.githubusercontent.com/nikitabobko/AeroSpace/main/resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "受 i3 启发的 macOS 高性能树形平铺窗口管理器，无需关闭 SIP 即可原生流畅运行。",
+  "description_en": "AeroSpace is an i3-like tiling window manager for macOS",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["aerospace", "平铺窗口", "窗口管理", "i3", "macos"],
+  "default_version": "v0.21.3-Beta",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 24035,
+  "forks": 840,
+  "is_verified": true,
+  "homepage": "https://nikitabobko.github.io/AeroSpace/guide",
+  "platforms": ["macos"],
+  "identifiers": {
+    "windows": [],
+    "linux": [],
+    "macos": ["AeroSpace.app"],
+    "android": [],
+    "ios": []
+  }
+}

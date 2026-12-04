@@ -1,0 +1,28 @@
+{
+  "id": "monitorcontrol/monitorcontrol",
+  "name": "MonitorControl",
+  "owner": "MonitorControl",
+  "repo": "MonitorControl",
+  "icon": "https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/MonitorControl/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "专为 macOS 打造的外接显示器亮度、对比度与音量原生快捷键控制工具。",
+  "description_en": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs.",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["monitorcontrol", "显示器控制", "外接显示器", "亮度调节", "ddc"],
+  "default_version": "v4.4.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 34925,
+  "forks": 1057,
+  "is_verified": true,
+  "homepage": "https://monitorcontrol.app",
+  "platforms": ["macos"],
+  "identifiers": {
+    "windows": [],
+    "linux": [],
+    "macos": ["MonitorControl.app"],
+    "android": [],
+    "ios": []
+  }
+}

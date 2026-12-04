@@ -1,0 +1,28 @@
+{
+  "id": "derailed/k9s",
+  "name": "K9s",
+  "owner": "derailed",
+  "repo": "k9s",
+  "icon": "https://raw.githubusercontent.com/derailed/k9s/master/assets/logo.png",
+  "icon_bg": "linear-gradient(135deg, #4f46e5, #3730a3)",
+  "description": "高效交互式 Kubernetes 集群终端管理面板（TUI），实时巡检 Pod、日志与集群资源。",
+  "description_en": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
+  "category": "ops",
+  "category_name": "运维部署",
+  "aliases": ["k9s", "kubernetes", "k8s", "集群管理", "tui"],
+  "default_version": "v0.51.0",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 35171,
+  "forks": 2387,
+  "is_verified": true,
+  "homepage": "https://k9scli.io",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["k9s.exe"],
+    "linux": ["k9s"],
+    "macos": ["k9s"],
+    "android": [],
+    "ios": []
+  }
+}

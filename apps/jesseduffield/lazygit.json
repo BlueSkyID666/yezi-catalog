@@ -1,0 +1,28 @@
+{
+  "id": "jesseduffield/lazygit",
+  "name": "Lazygit",
+  "owner": "jesseduffield",
+  "repo": "lazygit",
+  "icon": "https://avatars.githubusercontent.com/jesseduffield",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "高颜值高效率的终端 Git 可视化管理界面（TUI），支持交互式变基与逐行暂存。",
+  "description_en": "simple terminal UI for git commands",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["lazygit", "git", "tui", "终端git", "版本控制"],
+  "default_version": "v0.67.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 84281,
+  "forks": 3244,
+  "is_verified": true,
+  "homepage": "https://github.com/jesseduffield/lazygit",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["lazygit.exe"],
+    "linux": ["lazygit"],
+    "macos": ["lazygit"],
+    "android": [],
+    "ios": []
+  }
+}

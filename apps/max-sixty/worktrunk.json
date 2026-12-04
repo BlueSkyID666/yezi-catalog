@@ -1,0 +1,28 @@
+{
+  "id": "max-sixty/worktrunk",
+  "name": "Worktrunk",
+  "owner": "max-sixty",
+  "repo": "worktrunk",
+  "icon": "https://raw.githubusercontent.com/max-sixty/worktrunk/main/docs/public/logo.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "专为并行运行多个终端 AI 编程 Agent 设计的 Git Worktree 管理 CLI，轻松切换、清理与隔离多分支任务。",
+  "description_en": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["worktrunk", "wt", "git worktree", "agent并发", "终端工具"],
+  "default_version": "v0.83.0",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 12919,
+  "forks": 520,
+  "is_verified": true,
+  "homepage": "https://worktrunk.dev",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["wt.exe"],
+    "linux": ["wt"],
+    "macos": ["wt"],
+    "android": [],
+    "ios": []
+  }
+}

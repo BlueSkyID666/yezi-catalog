@@ -1,0 +1,28 @@
+{
+  "id": "google-gemini/gemini-cli",
+  "name": "Gemini CLI",
+  "owner": "google-gemini",
+  "repo": "gemini-cli",
+  "icon": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/packages/vscode-ide-companion/assets/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "Google 官方开源的终端 AI 智能体命令行工具，直接将 Gemini 推理、代码编辑与 MCP 工具调用带入本地 Shell 工作流。",
+  "description_en": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["gemini-cli", "gemini", "终端ai", "ai命令行", "coding agent"],
+  "default_version": "v0.72.0",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 109570,
+  "forks": 15073,
+  "is_verified": true,
+  "homepage": "https://geminicli.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["gemini.exe", "gemini"],
+    "linux": ["gemini"],
+    "macos": ["gemini"],
+    "android": [],
+    "ios": []
+  }
+}

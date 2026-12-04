@@ -1,0 +1,28 @@
+{
+  "id": "lymphatus/caesium-image-compressor",
+  "name": "Caesium",
+  "owner": "Lymphatus",
+  "repo": "caesium-image-compressor",
+  "icon": "https://raw.githubusercontent.com/Lymphatus/caesium-image-compressor/main/resources/icons/logo.png",
+  "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
+  "description": "轻量高效的开源图片压缩桌面工具，支持批量有损/无损压缩并保留画质细节。",
+  "description_en": "Caesium is an image compression software that helps you store, send and share digital pictures, supporting JPG, PNG, WebP and TIFF formats.   You can quickly reduce the file size (and resolution, if you want) by preserving the overall quality of the image.",
+  "category": "graphics",
+  "category_name": "图形创作",
+  "aliases": ["caesium", "图片压缩", "图像优化", "无损压缩"],
+  "default_version": "v2.8.5",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 6525,
+  "forks": 376,
+  "is_verified": true,
+  "homepage": "https://saerasoft.com/caesium",
+  "platforms": ["windows", "macos"],
+  "identifiers": {
+    "windows": ["Caesium Image Compressor.exe"],
+    "linux": [],
+    "macos": ["Caesium Image Compressor.app"],
+    "android": [],
+    "ios": []
+  }
+}

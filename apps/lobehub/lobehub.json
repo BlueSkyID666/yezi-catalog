@@ -1,0 +1,28 @@
+{
+  "id": "lobehub/lobehub",
+  "name": "LobeHub",
+  "owner": "lobehub",
+  "repo": "lobehub",
+  "icon": "https://raw.githubusercontent.com/lobehub/lobehub/canary/apps/desktop/build/icon.png",
+  "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
+  "description": "高颜值开源多智能体协作与 AI 对话桌面客户端（原 LobeChat），支持多模型接入、知识库、插件市场与 MCP 扩展。",
+  "description_en": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["lobehub", "lobechat", "ai客户端", "多智能体", "知识库"],
+  "default_version": "v2.3.7",
+  "added_at": "2026-12-04",
+  "license": "NOASSERTION",
+  "stars": 86413,
+  "forks": 16394,
+  "is_verified": true,
+  "homepage": "https://lobehub.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["LobeHub.exe"],
+    "linux": ["lobehub"],
+    "macos": ["LobeHub.app"],
+    "android": [],
+    "ios": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "farion1231/cc-switch",
+  "name": "CC Switch",
+  "owner": "farion1231",
+  "repo": "cc-switch",
+  "icon": "https://raw.githubusercontent.com/farion1231/cc-switch/main/src/assets/icons/logo.svg",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "一站式跨平台 AI 编程工具桌面管家，统一管理 Claude Code、Codex、OpenCode 与 Gemini CLI 的 API 商、MCP、Skills 与 Prompt。",
+  "description_en": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["cc-switch", "ccswitch", "claude code", "mcp管理", "skill管理"],
+  "default_version": "v4.0.47",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 159032,
+  "forks": 10380,
+  "is_verified": true,
+  "homepage": "https://ccswitch.io",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["CC Switch.exe"],
+    "linux": ["cc-switch"],
+    "macos": ["CC Switch.app"],
+    "android": [],
+    "ios": []
+  }
+}

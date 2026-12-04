@@ -1,0 +1,28 @@
+{
+  "id": "aaif-goose/goose",
+  "name": "Goose",
+  "owner": "aaif-goose",
+  "repo": "goose",
+  "icon": "https://raw.githubusercontent.com/aaif-goose/goose/main/ui/desktop/src/images/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "开源可扩展的本地 AI Agent 桌面与终端工具，原生深度集成 Model Context Protocol（MCP）并支持多模型自主执行任务。",
+  "description_en": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["goose", "ai agent", "mcp", "终端agent", "自动化助手"],
+  "default_version": "v1.61.1",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 57282,
+  "forks": 6724,
+  "is_verified": true,
+  "homepage": "https://goose-docs.ai/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Goose.exe", "goose.exe"],
+    "linux": ["Goose", "goose"],
+    "macos": ["Goose.app", "goose"],
+    "android": [],
+    "ios": []
+  }
+}

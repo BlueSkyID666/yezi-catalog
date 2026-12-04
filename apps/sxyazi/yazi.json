@@ -1,0 +1,28 @@
+{
+  "id": "sxyazi/yazi",
+  "name": "Yazi",
+  "owner": "sxyazi",
+  "repo": "yazi",
+  "icon": "https://raw.githubusercontent.com/sxyazi/yazi/main/assets/logo.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "基于全异步 I/O 的 Rust 极速终端文件管理器，支持图片预览、批量重命名与插件系统。",
+  "description_en": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["yazi", "文件管理器", "终端文件管理", "ranger替代", "tui"],
+  "default_version": "v26.9.1",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 43855,
+  "forks": 1085,
+  "is_verified": true,
+  "homepage": "https://yazi-rs.github.io",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["yazi.exe"],
+    "linux": ["yazi"],
+    "macos": ["yazi"],
+    "android": [],
+    "ios": []
+  }
+}

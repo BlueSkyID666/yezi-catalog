@@ -1,0 +1,28 @@
+{
+  "id": "qier222/yesplaymusic",
+  "name": "YesPlayMusic",
+  "owner": "qier222",
+  "repo": "YesPlayMusic",
+  "icon": "https://raw.githubusercontent.com/qier222/YesPlayMusic/main/assets/icons/png/24/3.0x/logo.png",
+  "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
+  "description": "高颜值的开源跨平台第三方网易云音乐播放器，界面清爽流畅并支持多种系统集成。",
+  "description_en": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+  "category": "media",
+  "category_name": "影音播放",
+  "aliases": ["yesplaymusic", "网易云音乐", "音乐播放器", "听歌"],
+  "default_version": "v3.1.1",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 33876,
+  "forks": 4688,
+  "is_verified": true,
+  "homepage": "https://yesplaymusic.0xtangerine.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["YesPlayMusic.exe"],
+    "linux": ["yesplaymusic"],
+    "macos": ["YesPlayMusic.app"],
+    "android": [],
+    "ios": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "danielmiessler/fabric",
+  "name": "Fabric",
+  "owner": "danielmiessler",
+  "repo": "Fabric",
+  "icon": "https://raw.githubusercontent.com/danielmiessler/Fabric/main/web/static/fabric-logo.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "开源命令行 AI 增强框架，通过丰富的社区模块化 Prompt Pattern 在终端管道中高效完成文本总结、代码审查与信息提取。",
+  "description_en": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["fabric", "prompt", "ai命令行", "终端ai", "工作流"],
+  "default_version": "v1.4.588",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 44846,
+  "forks": 4383,
+  "is_verified": true,
+  "homepage": "https://danielmiessler.com/p/fabric-origin-story",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["fabric.exe"],
+    "linux": ["fabric"],
+    "macos": ["fabric"],
+    "android": [],
+    "ios": []
+  }
+}

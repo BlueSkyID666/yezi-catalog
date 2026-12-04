@@ -1,0 +1,28 @@
+{
+  "id": "glzr-io/glazewm",
+  "name": "GlazeWM",
+  "owner": "glzr-io",
+  "repo": "glazewm",
+  "icon": "https://raw.githubusercontent.com/glzr-io/glazewm/main/resources/assets/icon.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "受 i3wm 启发的 Windows 与 macOS 轻量级平铺窗口管理器，提升键盘流多任务效率。",
+  "description_en": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["glazewm", "平铺窗口", "窗口管理", "tiling", "i3wm"],
+  "default_version": "v3.10.1",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 13076,
+  "forks": 490,
+  "is_verified": true,
+  "homepage": "https://github.com/glzr-io/glazewm",
+  "platforms": ["windows", "macos"],
+  "identifiers": {
+    "windows": ["glazewm.exe"],
+    "linux": [],
+    "macos": ["GlazeWM.app"],
+    "android": [],
+    "ios": []
+  }
+}

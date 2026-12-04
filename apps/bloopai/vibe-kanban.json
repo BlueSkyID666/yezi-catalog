@@ -1,0 +1,28 @@
+{
+  "id": "bloopai/vibe-kanban",
+  "name": "Vibe Kanban",
+  "owner": "BloopAI",
+  "repo": "vibe-kanban",
+  "icon": "https://avatars.githubusercontent.com/BloopAI",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "面向 AI 编程智能体的开源并行看板编排与 MCP 管理工具，支持在隔离工作区同时调度多个 Coding Agent 并审阅 Diff。",
+  "description_en": "Get 10X more out of Claude Code, Codex or any coding agent",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["vibe-kanban", "ai看板", "agent编排", "coding agent", "mcp"],
+  "default_version": "v0.1.47.1795936102",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 28908,
+  "forks": 3074,
+  "is_verified": true,
+  "homepage": "https://www.vibekanban.com/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["vibe-kanban.exe"],
+    "linux": ["vibe-kanban"],
+    "macos": ["vibe-kanban"],
+    "android": [],
+    "ios": []
+  }
+}

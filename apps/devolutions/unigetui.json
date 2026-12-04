@@ -1,0 +1,28 @@
+{
+  "id": "devolutions/unigetui",
+  "name": "UniGetUI",
+  "owner": "Devolutions",
+  "repo": "UniGetUI",
+  "icon": "https://raw.githubusercontent.com/Devolutions/UniGetUI/main/media/icon.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "原 WingetUI，统一管理 Winget、Scoop、Chocolatey、Pip 与 Npm 等包管理器的图形客户端。",
+  "description_en": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["unigetui", "wingetui", "包管理器", "软件管家", "winget"],
+  "default_version": "v2026.3.6",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 27446,
+  "forks": 1004,
+  "is_verified": true,
+  "homepage": "https://devolutions.net/unigetui/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["UniGetUI.exe"],
+    "linux": ["unigetui"],
+    "macos": ["UniGetUI.app"],
+    "android": [],
+    "ios": []
+  }
+}

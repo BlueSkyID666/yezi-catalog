@@ -1,0 +1,28 @@
+{
+  "id": "ente/ente",
+  "name": "Ente",
+  "owner": "ente",
+  "repo": "ente",
+  "icon": "https://cdn.simpleicons.org/ente",
+  "icon_bg": "linear-gradient(135deg, #059669, #047857)",
+  "description": "端到端加密的开源照片备份与双重验证安全生态工具，保障个人数据与密码隐私。",
+  "description_en": "💚 End-to-end encrypted cloud for everything.",
+  "category": "security",
+  "category_name": "安全加密",
+  "aliases": ["ente", "加密备份", "端到端加密", "2fa", "隐私保护"],
+  "default_version": "ente-cli-v0.4.7",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 30780,
+  "forks": 1958,
+  "is_verified": true,
+  "homepage": "https://ente.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["ente.exe"],
+    "linux": ["ente"],
+    "macos": ["ente"],
+    "android": [],
+    "ios": []
+  }
+}

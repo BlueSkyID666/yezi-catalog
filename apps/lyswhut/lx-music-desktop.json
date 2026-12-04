@@ -1,0 +1,28 @@
+{
+  "id": "lyswhut/lx-music-desktop",
+  "name": "LX Music Desktop",
+  "owner": "lyswhut",
+  "repo": "lx-music-desktop",
+  "icon": "https://raw.githubusercontent.com/lyswhut/lx-music-desktop/master/resources/icons/icon.png",
+  "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
+  "description": "洛雪音乐助手桌面版，支持自定义音源脚本、歌单导入、无损音质试听与桌面歌词。",
+  "description_en": "一个基于 Electron 的音乐软件",
+  "category": "media",
+  "category_name": "影音播放",
+  "aliases": ["lx music", "洛雪音乐", "音乐播放器", "桌面歌词", "听歌"],
+  "default_version": "v2.12.7",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 55976,
+  "forks": 7184,
+  "is_verified": true,
+  "homepage": "https://lyswhut.github.io/lx-music-doc/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["lx-music-desktop.exe"],
+    "linux": ["lx-music-desktop"],
+    "macos": ["lx-music-desktop.app"],
+    "android": [],
+    "ios": []
+  }
+}

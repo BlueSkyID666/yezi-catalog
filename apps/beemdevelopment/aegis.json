@@ -1,0 +1,28 @@
+{
+  "id": "beemdevelopment/aegis",
+  "name": "Aegis Authenticator",
+  "owner": "beemdevelopment",
+  "repo": "Aegis",
+  "icon": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/app/src/main/res/drawable/app_icon.png",
+  "icon_bg": "linear-gradient(135deg, #059669, #047857)",
+  "description": "免费开源、支持本地加密备份与生物识别解锁的 Android 两步验证（2FA）令牌管理应用。",
+  "description_en": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
+  "category": "security",
+  "category_name": "安全加密",
+  "aliases": ["aegis", "2fa", "双重验证", "totp", "身份验证器"],
+  "default_version": "v3.4.3",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 13696,
+  "forks": 632,
+  "is_verified": true,
+  "homepage": "https://getaegis.app",
+  "platforms": ["android"],
+  "identifiers": {
+    "windows": [],
+    "linux": [],
+    "macos": [],
+    "android": ["com.beemdevelopment.aegis"],
+    "ios": []
+  }
+}

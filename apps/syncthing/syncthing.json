@@ -1,0 +1,28 @@
+{
+  "id": "syncthing/syncthing",
+  "name": "Syncthing",
+  "owner": "syncthing",
+  "repo": "syncthing",
+  "icon": "https://cdn.simpleicons.org/syncthing",
+  "icon_bg": "linear-gradient(135deg, #0284c7, #0369a1)",
+  "description": "开源去中心化点对点连续文件同步工具，无需第三方云服务器即可在多设备间安全同步。",
+  "description_en": "Open Source Continuous File Synchronization",
+  "category": "network",
+  "category_name": "网络工具",
+  "aliases": ["syncthing", "文件同步", "p2p同步", "局域网同步", "网盘替代"],
+  "default_version": "v2.1.7",
+  "added_at": "2026-12-04",
+  "license": "MPL-2.0",
+  "stars": 91247,
+  "forks": 5640,
+  "is_verified": true,
+  "homepage": "https://syncthing.net/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["syncthing.exe"],
+    "linux": ["syncthing"],
+    "macos": ["syncthing"],
+    "android": [],
+    "ios": []
+  }
+}

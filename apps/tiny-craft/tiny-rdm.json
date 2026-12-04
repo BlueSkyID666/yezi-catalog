@@ -1,0 +1,28 @@
+{
+  "id": "tiny-craft/tiny-rdm",
+  "name": "Tiny RDM",
+  "owner": "tiny-craft",
+  "repo": "tiny-rdm",
+  "icon": "https://raw.githubusercontent.com/tiny-craft/tiny-rdm/main/frontend/src/assets/images/icon.png",
+  "icon_bg": "linear-gradient(135deg, #4f46e5, #3730a3)",
+  "description": "轻量级、现代化的跨平台开源 Redis 桌面图形管理工具，界面精美且占用内存极低。",
+  "description_en": "Tiny RDM (Tiny Redis Desktop Manager) - A modern, colorful, super lightweight Redis GUI client for Mac, Windows, and Linux. It also provides a web version that can be deployed via Docker.",
+  "category": "ops",
+  "category_name": "运维部署",
+  "aliases": ["tiny rdm", "tiny-rdm", "redis", "redis客户端", "数据库管理"],
+  "default_version": "v1.2.7",
+  "added_at": "2026-12-04",
+  "license": "GPL-3.0",
+  "stars": 13179,
+  "forks": 668,
+  "is_verified": true,
+  "homepage": "https://tinyrdm.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Tiny RDM.exe"],
+    "linux": ["tiny-rdm"],
+    "macos": ["Tiny RDM.app"],
+    "android": [],
+    "ios": []
+  }
+}

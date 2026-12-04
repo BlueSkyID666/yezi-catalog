@@ -1,0 +1,28 @@
+{
+  "id": "masscodeio/masscode",
+  "name": "massCode",
+  "owner": "massCodeIO",
+  "repo": "massCode",
+  "icon": "https://raw.githubusercontent.com/massCodeIO/massCode/main/docs/website/public/logo.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "专为开发者打造的开源免费代码片段管理工具，支持多级目录、标签与实时预览。",
+  "description_en": "A free, open-source developer workspace. Snippets, notes, HTTP requests, calculations, and dev tools in one local-first app.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["masscode", "snippets", "代码片段", "代码库"],
+  "default_version": "v6.4.0",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 7123,
+  "forks": 287,
+  "is_verified": true,
+  "homepage": "https://masscode.io",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["massCode.exe"],
+    "linux": ["masscode"],
+    "macos": ["massCode.app"],
+    "android": [],
+    "ios": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "jesseduffield/lazydocker",
+  "name": "Lazydocker",
+  "owner": "jesseduffield",
+  "repo": "lazydocker",
+  "icon": "https://avatars.githubusercontent.com/jesseduffield",
+  "icon_bg": "linear-gradient(135deg, #4f46e5, #3730a3)",
+  "description": "极简高效的 Docker 与 Docker Compose 终端管理界面（TUI），一键查看日志与容器状态。",
+  "description_en": "The lazier way to manage everything docker",
+  "category": "ops",
+  "category_name": "运维部署",
+  "aliases": ["lazydocker", "docker", "容器管理", "tui", "运维"],
+  "default_version": "v0.25.2",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 53539,
+  "forks": 1788,
+  "is_verified": true,
+  "homepage": "https://github.com/jesseduffield/lazydocker",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["lazydocker.exe"],
+    "linux": ["lazydocker"],
+    "macos": ["lazydocker"],
+    "android": [],
+    "ios": []
+  }
+}

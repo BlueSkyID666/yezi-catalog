@@ -1,0 +1,28 @@
+{
+  "id": "orcaslicer/orcaslicer",
+  "name": "OrcaSlicer",
+  "owner": "OrcaSlicer",
+  "repo": "OrcaSlicer",
+  "icon": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/web/image/logo.png",
+  "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
+  "description": "功能全面、社区活跃的开源 3D 打印机切片软件，内置丰富校准工具与多机型配置。",
+  "description_en": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
+  "category": "graphics",
+  "category_name": "图形创作",
+  "aliases": ["orcaslicer", "3d打印", "切片软件", "gcode", "bambu"],
+  "default_version": "v2.5.3",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 16762,
+  "forks": 3619,
+  "is_verified": true,
+  "homepage": "https://www.orcaslicer.com",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["orca-slicer.exe"],
+    "linux": ["orca-slicer"],
+    "macos": ["OrcaSlicer.app"],
+    "android": [],
+    "ios": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "electerm/electerm",
+  "name": "electerm",
+  "owner": "electerm",
+  "repo": "electerm",
+  "icon": "https://avatars.githubusercontent.com/electerm",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "开源跨平台全能终端、SSH/SFTP 文件传输、Telnet、串口、RDP 与 VNC 客户端。",
+  "description_en": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["electerm", "ssh", "sftp", "终端", "远程连接"],
+  "default_version": "v6.0.6",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 15771,
+  "forks": 1271,
+  "is_verified": true,
+  "homepage": "https://electerm.org",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["electerm.exe"],
+    "linux": ["electerm"],
+    "macos": ["electerm.app"],
+    "android": [],
+    "ios": []
+  }
+}

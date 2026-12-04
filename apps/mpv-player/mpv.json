@@ -1,0 +1,28 @@
+{
+  "id": "mpv-player/mpv",
+  "name": "mpv",
+  "owner": "mpv-player",
+  "repo": "mpv",
+  "icon": "https://cdn.simpleicons.org/mpv",
+  "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
+  "description": "轻量极致、硬件解码强大的开源跨平台命令行与极简视频播放器，支持丰富脚本扩展。",
+  "description_en": "🎥 Command line media player",
+  "category": "media",
+  "category_name": "影音播放",
+  "aliases": ["mpv", "视频播放器", "播放器", "开源播放器"],
+  "default_version": "v0.42.0",
+  "added_at": "2026-12-04",
+  "license": "NOASSERTION",
+  "stars": 38422,
+  "forks": 3707,
+  "is_verified": true,
+  "homepage": "https://mpv.io",
+  "platforms": ["windows", "macos"],
+  "identifiers": {
+    "windows": ["mpv.exe"],
+    "linux": [],
+    "macos": ["mpv.app", "mpv"],
+    "android": [],
+    "ios": []
+  }
+}

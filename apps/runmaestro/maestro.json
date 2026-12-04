@@ -1,0 +1,28 @@
+{
+  "id": "runmaestro/maestro",
+  "name": "Maestro",
+  "owner": "RunMaestro",
+  "repo": "Maestro",
+  "icon": "https://raw.githubusercontent.com/RunMaestro/Maestro/main/build/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "面向多智能体并行开发的桌面指挥中心，原生整合 Git Worktree 与 Playbook，统一编排 Claude Code、OpenCode 与 Codex。",
+  "description_en": "Agent Orchestration Command Center",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["maestro", "agent编排", "多智能体", "worktree", "claude code"],
+  "default_version": "v1.0.4",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 3655,
+  "forks": 393,
+  "is_verified": true,
+  "homepage": "https://RunMaestro.ai",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Maestro.exe"],
+    "linux": ["maestro"],
+    "macos": ["Maestro.app"],
+    "android": [],
+    "ios": []
+  }
+}

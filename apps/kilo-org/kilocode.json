@@ -1,0 +1,28 @@
+{
+  "id": "kilo-org/kilocode",
+  "name": "Kilo Code",
+  "owner": "Kilo-Org",
+  "repo": "kilocode",
+  "icon": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/logo.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "全开源 AI 编程助手 CLI 与多模型开发智能体工具，支持终端交互式代码生成、重构与自动调试。",
+  "description_en": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["kilocode", "kilo", "ai编程", "coding agent", "cli"],
+  "default_version": "v7.8.40",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 28200,
+  "forks": 3420,
+  "is_verified": true,
+  "homepage": "https://kilo.ai/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["kilo.exe"],
+    "linux": ["kilo"],
+    "macos": ["kilo"],
+    "android": [],
+    "ios": []
+  }
+}

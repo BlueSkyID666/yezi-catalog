@@ -1,0 +1,28 @@
+{
+  "id": "dyad-sh/dyad",
+  "name": "Dyad",
+  "owner": "dyad-sh",
+  "repo": "dyad",
+  "icon": "https://raw.githubusercontent.com/dyad-sh/dyad/main/assets/logo.svg",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "本地运行的开源 AI 全栈应用构建器桌面软件（v0 / Lovable 开源替代），支持连接本地或云端大模型实时生成与预览应用。",
+  "description_en": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["dyad", "ai建站", "v0替代", "ai应用生成", "全栈开发"],
+  "default_version": "v1.24.0",
+  "added_at": "2026-12-04",
+  "license": "NOASSERTION",
+  "stars": 22521,
+  "forks": 2863,
+  "is_verified": true,
+  "homepage": "https://dyad.sh",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["dyad.exe"],
+    "linux": ["dyad"],
+    "macos": ["Dyad.app"],
+    "android": [],
+    "ios": []
+  }
+}

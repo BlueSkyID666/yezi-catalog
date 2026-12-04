@@ -1,0 +1,28 @@
+{
+  "id": "rclone/rclone",
+  "name": "rclone",
+  "owner": "rclone",
+  "repo": "rclone",
+  "icon": "https://cdn.simpleicons.org/rclone",
+  "icon_bg": "linear-gradient(135deg, #0284c7, #0369a1)",
+  "description": "云存储时代的“rsync”，支持数十种网盘与对象存储的高效同步、挂载、加密与迁移工具。",
+  "description_en": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+  "category": "network",
+  "category_name": "网络工具",
+  "aliases": ["rclone", "网盘同步", "云存储", "对象存储", "s3"],
+  "default_version": "v1.76.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 61514,
+  "forks": 5805,
+  "is_verified": true,
+  "homepage": "https://rclone.org",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["rclone.exe"],
+    "linux": ["rclone"],
+    "macos": ["rclone"],
+    "android": [],
+    "ios": []
+  }
+}

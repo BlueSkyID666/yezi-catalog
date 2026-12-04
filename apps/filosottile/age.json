@@ -1,0 +1,28 @@
+{
+  "id": "filosottile/age",
+  "name": "age",
+  "owner": "FiloSottile",
+  "repo": "age",
+  "icon": "https://raw.githubusercontent.com/FiloSottile/age/main/logo/logo.png",
+  "icon_bg": "linear-gradient(135deg, #059669, #047857)",
+  "description": "简单、现代且安全的文件加密命令行工具，密钥格式清晰，旨在取代繁琐的 GPG 文件加密。",
+  "description_en": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+  "category": "security",
+  "category_name": "安全加密",
+  "aliases": ["age", "文件加密", "gpg替代", "加密工具", "安全"],
+  "default_version": "v1.4.0",
+  "added_at": "2026-12-04",
+  "license": "BSD-3-Clause",
+  "stars": 24679,
+  "forks": 701,
+  "is_verified": true,
+  "homepage": "https://age-encryption.org",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["age.exe"],
+    "linux": ["age"],
+    "macos": ["age"],
+    "android": [],
+    "ios": []
+  }
+}

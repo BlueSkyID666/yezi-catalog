@@ -1,0 +1,28 @@
+{
+  "id": "smtg-ai/claude-squad",
+  "name": "Claude Squad",
+  "owner": "smtg-ai",
+  "repo": "claude-squad",
+  "icon": "https://avatars.githubusercontent.com/smtg-ai",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "基于 tmux 与隔离 Git Worktree 的终端多智能体管理器（TUI），可同时在后台并行调度 Claude Code、Codex 与 Aider。",
+  "description_en": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["claude-squad", "cs", "多agent", "终端tui", "worktree"],
+  "default_version": "v1.0.20",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 8920,
+  "forks": 646,
+  "is_verified": true,
+  "homepage": "https://smtg-ai.github.io/claude-squad/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["cs.exe", "claude-squad.exe"],
+    "linux": ["cs", "claude-squad"],
+    "macos": ["cs", "claude-squad"],
+    "android": [],
+    "ios": []
+  }
+}

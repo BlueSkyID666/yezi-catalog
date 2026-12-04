@@ -1,0 +1,28 @@
+{
+  "id": "storytold/photocraft",
+  "name": "PhotoCraft",
+  "owner": "storytold",
+  "repo": "photocraft",
+  "icon": "https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/photocraft.svg",
+  "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
+  "description": "纯 Rust 打造的原生高性能图像编辑与设计软件，支持图层、调整图层与 PSD 文件兼容。",
+  "description_en": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+  "category": "graphics",
+  "category_name": "图形创作",
+  "aliases": ["photocraft", "ps替代", "图像编辑", "修图", "psd"],
+  "default_version": "v0.23.1",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 82872,
+  "forks": 14521,
+  "is_verified": true,
+  "homepage": "https://getartcraft.com/apps/photocraft",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["photocraft.exe"],
+    "linux": ["photocraft"],
+    "macos": ["PhotoCraft.app"],
+    "android": [],
+    "ios": []
+  }
+}

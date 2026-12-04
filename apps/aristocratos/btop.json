@@ -1,0 +1,28 @@
+{
+  "id": "aristocratos/btop",
+  "name": "btop",
+  "owner": "aristocratos",
+  "repo": "btop",
+  "icon": "https://raw.githubusercontent.com/aristocratos/btop/main/Img/icon.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "界面精美且响应灵敏的终端系统资源监控工具，实时展示 CPU、内存、磁盘与网络状态。",
+  "description_en": "A monitor of resources",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["btop", "htop替代", "系统监控", "资源监控", "进程管理"],
+  "default_version": "v1.4.8",
+  "added_at": "2026-12-04",
+  "license": "Apache-2.0",
+  "stars": 35630,
+  "forks": 1280,
+  "is_verified": true,
+  "homepage": "https://github.com/aristocratos/btop",
+  "platforms": ["linux"],
+  "identifiers": {
+    "windows": [],
+    "linux": ["btop"],
+    "macos": [],
+    "android": [],
+    "ios": []
+  }
+}

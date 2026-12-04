@@ -1,0 +1,28 @@
+{
+  "id": "stellarium/stellarium",
+  "name": "Stellarium",
+  "owner": "Stellarium",
+  "repo": "stellarium",
+  "icon": "https://raw.githubusercontent.com/Stellarium/stellarium/master/data/icons/512x512/stellarium.png",
+  "icon_bg": "linear-gradient(135deg, #0d9488, #0f766e)",
+  "description": "开源跨平台桌面天文馆软件，以逼真 3D 渲染实时展现数十万颗恒星、行星与深空天体。",
+  "description_en": "Stellarium is a free GPL software which renders realistic skies in real time with OpenGL. It is available for Linux/Unix, Windows, macOS and Haiku. With Stellarium, you really see what you can see with your eyes, binoculars or a small telescope.",
+  "category": "reading",
+  "category_name": "阅读学习",
+  "aliases": ["stellarium", "天文馆", "星空模拟", "天文", "观星"],
+  "default_version": "v26.3",
+  "added_at": "2026-12-04",
+  "license": "GPL-2.0",
+  "stars": 10223,
+  "forks": 1089,
+  "is_verified": true,
+  "homepage": "https://stellarium.org",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["stellarium.exe"],
+    "linux": ["stellarium"],
+    "macos": ["Stellarium.app"],
+    "android": [],
+    "ios": []
+  }
+}

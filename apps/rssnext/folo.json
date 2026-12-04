@@ -1,0 +1,28 @@
+{
+  "id": "rssnext/folo",
+  "name": "Folo",
+  "owner": "RSSNext",
+  "repo": "Folo",
+  "icon": "https://cdn.simpleicons.org/folo",
+  "icon_bg": "linear-gradient(135deg, #0d9488, #0f766e)",
+  "description": "新一代 AI 驱动的开源信息流与 RSS 订阅阅读器，支持文章摘要、翻译与多端同步。",
+  "description_en": "🧡 Folo is the AI RSS Reader",
+  "category": "reading",
+  "category_name": "阅读学习",
+  "aliases": ["folo", "follow", "rss", "信息流", "阅读器"],
+  "default_version": "desktop/v1.18.0",
+  "added_at": "2026-12-04",
+  "license": "AGPL-3.0",
+  "stars": 39420,
+  "forks": 2164,
+  "is_verified": true,
+  "homepage": "https://app.folo.is",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Folo.exe"],
+    "linux": ["folo"],
+    "macos": ["Folo.app"],
+    "android": [],
+    "ios": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "micro-editor/micro",
+  "name": "micro",
+  "owner": "micro-editor",
+  "repo": "micro",
+  "icon": "https://raw.githubusercontent.com/micro-editor/micro/master/assets/micro-logo.svg",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "现代且直观的终端文本编辑器，支持常见快捷键、鼠标操作与多光标编辑。",
+  "description_en": "A modern and intuitive terminal-based text editor",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["micro", "nano替代", "终端文本编辑器", "编辑器"],
+  "default_version": "v2.0.15",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 30067,
+  "forks": 1415,
+  "is_verified": true,
+  "homepage": "https://micro-editor.github.io",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["micro.exe"],
+    "linux": ["micro"],
+    "macos": ["micro"],
+    "android": [],
+    "ios": []
+  }
+}

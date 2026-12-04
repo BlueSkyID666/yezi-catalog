@@ -1,0 +1,28 @@
+{
+  "id": "openhands/openhands",
+  "name": "OpenHands",
+  "owner": "OpenHands",
+  "repo": "OpenHands",
+  "icon": "https://raw.githubusercontent.com/OpenHands/OpenHands/main/electron/build-resources/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "开源自主软件工程 AI Agent 平台与 Agent Canvas 桌面客户端，可自动读写代码库、执行终端命令并完成复杂开发任务。",
+  "description_en": "🙌 OpenHands: AI-Driven Development",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["openhands", "opendevin", "ai工程师", "coding agent", "自动编程"],
+  "default_version": "v1.48.0",
+  "added_at": "2026-12-04",
+  "license": "MIT",
+  "stars": 94835,
+  "forks": 12729,
+  "is_verified": true,
+  "homepage": "https://openhands.dev",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["OpenHands Agent Canvas.exe"],
+    "linux": ["agent-canvas", "openhands"],
+    "macos": ["OpenHands Agent Canvas.app"],
+    "android": [],
+    "ios": []
+  }
+}
