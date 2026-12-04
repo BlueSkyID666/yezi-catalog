@@ -3,7 +3,7 @@
   "name": "VNote",
   "owner": "vnotex",
   "repo": "vnote",
-  "icon": "https://avatars.githubusercontent.com/vnotex",
+  "icon": "https://raw.githubusercontent.com/vnotex/vnote/master/src/data/core/logo/vnote.png",
   "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
   "description": "舒适高效的本地开源 Markdown 笔记管理平台，支持多标签页、大纲导航、知识库管理与跨平台同步。",
   "description_en": "A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.",

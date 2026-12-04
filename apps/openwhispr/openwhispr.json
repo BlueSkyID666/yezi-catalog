@@ -3,7 +3,7 @@
   "name": "OpenWhispr",
   "owner": "OpenWhispr",
   "repo": "openwhispr",
-  "icon": "https://avatars.githubusercontent.com/OpenWhispr",
+  "icon": "https://openwhispr.com/icon@2x.png",
   "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
   "description": "隐私优先的开源本地 Whisper 语音听写与 AI 会议转录桌面应用（WisprFlow 开源替代），支持热词与 AI 智能润色。",
   "description_en": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",

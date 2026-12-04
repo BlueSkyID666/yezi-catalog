@@ -3,7 +3,7 @@
   "name": "Kilo Code",
   "owner": "Kilo-Org",
   "repo": "kilocode",
-  "icon": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/logo.png",
+  "icon": "https://kilo.ai/favicon/android-chrome-512x512.png",
   "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
   "description": "全开源 AI 编程助手 CLI 与多模型开发智能体工具，支持终端交互式代码生成、重构与自动调试。",
   "description_en": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",

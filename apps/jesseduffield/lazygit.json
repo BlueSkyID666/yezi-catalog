@@ -3,7 +3,7 @@
   "name": "Lazygit",
   "owner": "jesseduffield",
   "repo": "lazygit",
-  "icon": "https://avatars.githubusercontent.com/jesseduffield",
+  "icon": "https://user-images.githubusercontent.com/8456633/174470852-339b5011-5800-4bb9-a628-ff230aa8cd4e.png",
   "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
   "description": "高颜值高效率的终端 Git 可视化管理界面（TUI），支持交互式变基与逐行暂存。",
   "description_en": "simple terminal UI for git commands",

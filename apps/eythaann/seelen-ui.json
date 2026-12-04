@@ -3,7 +3,7 @@
   "name": "Seelen UI",
   "owner": "eythaann",
   "repo": "Seelen-UI",
-  "icon": "https://avatars.githubusercontent.com/eythaann",
+  "icon": "https://raw.githubusercontent.com/eythaann/Seelen-UI/master/src/static/icons/app/icon.svg",
   "icon_bg": "linear-gradient(135deg, #475569, #334155)",
   "description": "高度可定制的 Windows 桌面美化与增强环境，支持任务栏 Dock、平铺窗口与主题插件。",
   "description_en": "The Fully Customizable Desktop Environment for Windows 10/11.",

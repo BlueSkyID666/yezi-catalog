@@ -3,7 +3,7 @@
   "name": "electerm",
   "owner": "electerm",
   "repo": "electerm",
-  "icon": "https://avatars.githubusercontent.com/electerm",
+  "icon": "https://raw.githubusercontent.com/electerm/electerm-resource/master/build-res/appx/StoreLogo.png",
   "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
   "description": "开源跨平台全能终端、SSH/SFTP 文件传输、Telnet、串口、RDP 与 VNC 客户端。",
   "description_en": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",

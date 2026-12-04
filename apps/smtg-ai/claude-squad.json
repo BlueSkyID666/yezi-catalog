@@ -3,7 +3,7 @@
   "name": "Claude Squad",
   "owner": "smtg-ai",
   "repo": "claude-squad",
-  "icon": "https://avatars.githubusercontent.com/smtg-ai",
+  "icon": "https://cdn.simpleicons.org/claude",
   "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
   "description": "基于 tmux 与隔离 Git Worktree 的终端多智能体管理器（TUI），可同时在后台并行调度 Claude Code、Codex 与 Aider。",
   "description_en": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",

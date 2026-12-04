@@ -3,7 +3,7 @@
   "name": "ComfyUI",
   "owner": "Comfy-Org",
   "repo": "ComfyUI",
-  "icon": "https://avatars.githubusercontent.com/Comfy-Org",
+  "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/comfyui.png",
   "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
   "description": "功能最强大的开源节点式 AI 图像与视频生成工作流平台，支持 Stable Diffusion、Flux 等模型的可视化编排。",
   "description_en": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
