@@ -1,0 +1,28 @@
+{
+  "id": "xfangfang/macast",
+  "name": "Macast",
+  "owner": "xfangfang",
+  "repo": "Macast",
+  "icon": "https://raw.githubusercontent.com/xfangfang/Macast/main/macast/assets/icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "Macast 是一款使用 mpv 作为 DLNA 媒体渲染器的跨平台应用程序。",
+  "description_en": "Macast is a cross-platform application which using mpv as DLNA Media Renderer.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["macast", "xfangfang/macast"],
+  "default_version": "v0.7",
+  "added_at": "2026-12-08",
+  "license": "GPL-3.0",
+  "stars": 6995,
+  "forks": 469,
+  "is_verified": true,
+  "homepage": "https://xfangfang.github.io/Macast/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["Macast.exe", "macast.exe"],
+    "linux": ["Macast", "macast"],
+    "macos": ["Macast", "macast"],
+    "android": [],
+    "ios": []
+  }
+}
