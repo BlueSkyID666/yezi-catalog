@@ -1,0 +1,28 @@
+{
+  "id": "bluepointlilac/contextmenumanager",
+  "name": "contextmenumanager",
+  "owner": "BluePointLilac",
+  "repo": "ContextMenuManager",
+  "icon": "https://raw.githubusercontent.com/BluePointLilac/ContextMenuManager/refs/heads/master/ContextMenuManager/Properties/AppIcon.ico",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "🖱️ 纯粹的Windows右键菜单管理程序",
+  "description_en": "🖱️ A clean, no-frills Windows context menu manager",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["contextmenumanager", "bluepointlilac/contextmenumanager"],
+  "default_version": "3.3.3.1",
+  "added_at": "2026-12-08",
+  "license": "GPL-3.0",
+  "stars": 20549,
+  "forks": 905,
+  "is_verified": true,
+  "homepage": "https://bluepointlilac.github.io/ContextMenuManager",
+  "platforms": ["windows"],
+  "identifiers": {
+    "windows": ["ContextMenuManager.exe", "contextmenumanager.exe"],
+    "linux": [],
+    "macos": [],
+    "android": [],
+    "ios": []
+  }
+}
