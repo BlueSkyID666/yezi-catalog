@@ -1,0 +1,28 @@
+{
+  "id": "ccch1mneyyy/dsh-tui",
+  "name": "dsh-TUI",
+  "owner": "ccch1mneyyy",
+  "repo": "dsh-TUI",
+  "icon": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/assets/plugin-icon.svg",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+  "description_en": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["dsh-tui", "ccch1mneyyy/dsh-tui"],
+  "default_version": "v0.20.2",
+  "added_at": "2026-12-08",
+  "license": "MIT",
+  "stars": 8810,
+  "forks": 417,
+  "is_verified": true,
+  "homepage": "https://dshtui.com/",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["dsh-TUI.exe", "dsh-tui.exe", "dshtui.exe"],
+    "linux": ["dsh-TUI", "dsh-tui", "dshtui"],
+    "macos": ["dsh-TUI", "dsh-tui", "dshtui"],
+    "android": [],
+    "ios": []
+  }
+}
