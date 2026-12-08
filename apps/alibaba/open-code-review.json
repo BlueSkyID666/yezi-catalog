@@ -1,0 +1,28 @@
+{
+  "id": "alibaba/open-code-review",
+  "name": "open-code-review",
+  "owner": "alibaba",
+  "repo": "open-code-review",
+  "icon": "https://raw.githubusercontent.com/alibaba/open-code-review/main/internal/viewer/static/icons/logo.svg",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "安全、快速、高效，历经阿里巴巴超大规模实战验证。混合架构代码审查工具：确定性流水线 + LLM Agent，支持精准行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+  "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["open-code-review", "alibaba/open-code-review"],
+  "default_version": "v1.14.9",
+  "added_at": "2026-12-08",
+  "license": "Apache-2.0",
+  "stars": 58810,
+  "forks": 4649,
+  "is_verified": true,
+  "homepage": "https://open-codereview.ai",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["open-code-review.exe", "opencodereview.exe"],
+    "linux": ["open-code-review", "opencodereview"],
+    "macos": ["open-code-review", "opencodereview"],
+    "android": [],
+    "ios": []
+  }
+}
