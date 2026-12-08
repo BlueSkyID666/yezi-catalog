@@ -1,0 +1,28 @@
+{
+  "id": "s1dashu/quiet-md",
+  "name": "quiet-md",
+  "owner": "s1dashu",
+  "repo": "quiet-md",
+  "icon": "https://raw.githubusercontent.com/s1dashu/quiet-md/main/assets/branding/app-icon.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "适用于 macOS、Windows 和 Linux 的极速原生笔记应用与富文本编辑器。基于 Rust + GPUI 构建，本地优先，设计精美。",
+  "description_en": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["quiet-md", "s1dashu/quiet-md"],
+  "default_version": "v0.2.3",
+  "added_at": "2026-12-08",
+  "license": "MIT",
+  "stars": 3612,
+  "forks": 321,
+  "is_verified": true,
+  "homepage": "https://quiet.md",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["quiet-md.exe", "quietmd.exe"],
+    "linux": ["quiet-md", "quietmd"],
+    "macos": ["quiet-md", "quietmd"],
+    "android": [],
+    "ios": []
+  }
+}
