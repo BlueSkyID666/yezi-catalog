@@ -1,0 +1,28 @@
+{
+  "id": "jark006/jarkviewer",
+  "name": "JarkViewer",
+  "owner": "jark006",
+  "repo": "JarkViewer",
+  "icon": "https://raw.githubusercontent.com/jark006/JarkViewer/main/JarkViewer/file/aboutIcon.png",
+  "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
+  "description": "一款简约且飞快的看图软件，支持 AVIF、HEIC、JPEG-XL 和 实况照片 等超多新兴图像格式！",
+  "description_en": "fast image viewer that supports a wide range of emerging image formats such as AVIF, HEIC, JPEG-XL, and Live Photos!",
+  "category": "graphics",
+  "category_name": "图形创作",
+  "aliases": ["jarkviewer", "jark006/jarkviewer"],
+  "default_version": "v2.0",
+  "added_at": "2026-12-08",
+  "license": "GPL-3.0",
+  "stars": 1427,
+  "forks": 58,
+  "is_verified": true,
+  "homepage": "https://jark006.github.io/JarkViewer",
+  "platforms": ["windows"],
+  "identifiers": {
+    "windows": ["JarkViewer.exe", "jarkviewer.exe"],
+    "linux": [],
+    "macos": [],
+    "android": [],
+    "ios": []
+  }
+}
