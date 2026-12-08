@@ -1,0 +1,28 @@
+{
+  "id": "herdrdev/herdr",
+  "name": "herdr",
+  "owner": "herdrdev",
+  "repo": "herdr",
+  "icon": "https://raw.githubusercontent.com/herdrdev/herdr/master/assets/logo.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "the runtime your coding agents live on",
+  "description_en": "你的编程 Agent 栖身其上的运行底座",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["herdr", "herdrdev/herdr"],
+  "default_version": "v0.9.5",
+  "added_at": "2026-12-08",
+  "license": "Apache-2.0",
+  "stars": 54767,
+  "forks": 4420,
+  "is_verified": true,
+  "homepage": "https://herdr.dev",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["herdr.exe"],
+    "linux": ["herdr"],
+    "macos": ["herdr"],
+    "android": [],
+    "ios": []
+  }
+}
