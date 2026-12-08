@@ -29,13 +29,14 @@ jobs:
     runs-on: ubuntu-latest
     env:
       REPO: ${{ github.repository }}
-      GH_TOKEN: ${{ github.token }}
-      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ secrets.CATALOG_BOT_TOKEN || github.token }}
+      GITHUB_TOKEN: ${{ secrets.CATALOG_BOT_TOKEN || github.token }}
       AUTO_MERGE_MODE: ${{ vars.AUTO_MERGE_MODE || 'direct' }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          token: ${{ secrets.CATALOG_BOT_TOKEN || github.token }}
 
       - uses: actions/setup-node@v4
         with:
