@@ -1,0 +1,28 @@
+{
+  "id": "xinglingqaq/pulse",
+  "name": "pulse",
+  "owner": "xinglingqaq",
+  "repo": "pulse",
+  "icon": "https://raw.githubusercontent.com/xinglingqaq/pulse/master/assets/velt-icon.svg",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "不到 1 MB 的原生 Rust + Direct2D Windows 任务管理器，集成内存清理、文件占用排查、桌面浮窗与历史回溯",
+  "description_en": "A sub-1MB native Rust + Direct2D Windows task manager with built-in memory cleaning, file lock detection, a desktop overlay, and history tracking.",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["pulse", "xinglingqaq/pulse"],
+  "default_version": "v0.1.10",
+  "added_at": "2026-12-08",
+  "license": "MIT",
+  "stars": 39,
+  "forks": 3,
+  "is_verified": true,
+  "homepage": "https://github.com/xinglingqaq/pulse",
+  "platforms": ["windows"],
+  "identifiers": {
+    "windows": ["pulse.exe"],
+    "linux": [],
+    "macos": [],
+    "android": [],
+    "ios": []
+  }
+}
