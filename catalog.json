@@ -12071,6 +12071,34 @@
     }
   },
   {
+    "id": "nsjsv/bennu",
+    "name": "bennu",
+    "owner": "nsjsv",
+    "repo": "bennu",
+    "icon": "https://raw.githubusercontent.com/nsjsv/bennu/main/packaging/linux/icons/hicolor/512x512/apps/bennu.png",
+    "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+    "description": "Bennu—Rust实现的原生Linux文件管理器",
+    "description_en": "Bennu — A Native Linux File Manager Written in Rust",
+    "category": "system",
+    "category_name": "系统实用",
+    "aliases": ["bennu", "nsjsv/bennu"],
+    "default_version": "v0.6.1",
+    "added_at": "2026-12-08",
+    "license": "GPL-3.0",
+    "stars": 107,
+    "forks": 3,
+    "is_verified": true,
+    "homepage": "https://github.com/nsjsv/Bennu",
+    "platforms": ["linux"],
+    "identifiers": {
+      "windows": [],
+      "linux": ["bennu"],
+      "macos": [],
+      "android": [],
+      "ios": []
+    }
+  },
+  {
     "id": "s1dashu/quiet-md",
     "name": "quiet-md",
     "owner": "s1dashu",
