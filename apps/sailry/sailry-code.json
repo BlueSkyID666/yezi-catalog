@@ -1,0 +1,28 @@
+{
+  "id": "sailry/sailry-code",
+  "name": "sailry-code",
+  "owner": "sailry",
+  "repo": "sailry-code",
+  "icon": "https://raw.githubusercontent.com/sailry/sailry-code/main/apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+  "icon_bg": "linear-gradient(135deg, #475569, #334155)",
+  "description": "纯 Go 原生 GPU 渲染 AI 编程工作站与多 Bot 团队协作台（告别 Electron，内置 Git/DB/SSH 工作台，支持端到端 P2P 手机远控）",
+  "description_en": "Pure-Go native GPU AI coding workstation & multi-Bot team desk (zero Electron, Git/DB/SSH workbench, E2E P2P mobile control)",
+  "category": "system",
+  "category_name": "系统实用",
+  "aliases": ["sailry-code", "sailry/sailry-code"],
+  "default_version": "v0.4.14",
+  "added_at": "2026-12-10",
+  "license": "Apache-2.0",
+  "stars": 15,
+  "forks": 2,
+  "is_verified": true,
+  "homepage": "https://sailry.dev",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "identifiers": {
+    "windows": ["sailry-code.exe", "sailrycode.exe"],
+    "linux": ["sailry-code", "sailrycode"],
+    "macos": ["sailry-code", "sailrycode"],
+    "android": ["sailry-code", "sailrycode"],
+    "ios": []
+  }
+}
