@@ -16,7 +16,7 @@
   "stars": 22106,
   "forks": 10718,
   "is_verified": true,
-  "homepage": "https://github.com/apps/desktop",
+  "homepage": "https://desktop.github.com",
   "platforms": ["windows", "macos"],
   "identifiers": {
     "windows": ["GitHubDesktop.exe"],

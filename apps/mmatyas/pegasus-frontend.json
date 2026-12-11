@@ -16,7 +16,7 @@
   "stars": 1933,
   "forks": 180,
   "is_verified": true,
-  "homepage": "http://pegasus-frontend.org",
+  "homepage": "https://pegasus-frontend.org",
   "platforms": ["macos", "linux", "android"],
   "identifiers": {
     "windows": [],

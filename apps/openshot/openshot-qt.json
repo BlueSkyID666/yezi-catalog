@@ -16,7 +16,7 @@
   "stars": 6784,
   "forks": 843,
   "is_verified": true,
-  "homepage": "http://www.openshot.org",
+  "homepage": "https://www.openshot.org",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["OpenShot.exe"],

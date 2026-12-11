@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/resources/icons/app/app.png",
   "icon_bg": "linear-gradient(135deg, #475569, #334155)",
   "description": "给 macOS 带来 Windows 风格 Alt+Tab 的窗口预览切换器。",
-  "description_en": "Windows alt-tab on macOS ",
+  "description_en": "Windows alt-tab on macOS",
   "category": "system",
   "category_name": "系统实用",
   "aliases": ["窗口切换", "alt tab", "macos"],

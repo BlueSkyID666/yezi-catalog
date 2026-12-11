@@ -9,7 +9,7 @@
   "description_en": "Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.",
   "category": "media",
   "category_name": "影音播放",
-  "aliases": [],
+  "aliases": ["drift", "视频编辑器", "video editor"],
   "default_version": "v0.9.2",
   "added_at": "2026-10-16",
   "license": "GPL-3.0",

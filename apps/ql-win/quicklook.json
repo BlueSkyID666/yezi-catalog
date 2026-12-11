@@ -16,6 +16,7 @@
   "stars": 25766,
   "forks": 1375,
   "is_verified": true,
+  "homepage": "https://quicklookapp.vercel.app",
   "platforms": ["windows"],
   "identifiers": {
     "windows": ["QuickLook.exe"]

@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/GopeedLab/gopeed/main/ui/flutter/assets/icon/icon.svg",
   "icon_bg": "linear-gradient(135deg, #0284c7, #0369a1)",
   "description": "使用 Go 与 Flutter 打造的现代全平台高速下载器，支持 HTTP、BT、磁力链与扩展插件。",
-  "description_en": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+  "description_en": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
   "category": "network",
   "category_name": "网络工具",
   "aliases": ["gopeed", "下载器", "bt下载", "磁力下载", "高速下载"],

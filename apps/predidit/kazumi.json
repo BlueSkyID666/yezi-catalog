@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/Predidit/Kazumi/main/web/icons/Icon-maskable-512.png",
   "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
   "description": "基于自定义规则的跨平台开源番剧采集与弹幕播放器，支持多端追番与超分辨率播放。",
-  "description_en": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+  "description_en": "A cross-platform open-source anime aggregator and danmaku player based on custom rules, supporting multi-device tracking and super-resolution playback.",
   "category": "media",
   "category_name": "影音播放",
   "aliases": ["kazumi", "番剧", "弹幕播放器", "追番", "动漫"],

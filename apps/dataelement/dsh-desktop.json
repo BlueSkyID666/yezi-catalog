@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/dataelement/dsh-desktop/main/build/icon.png",
   "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
   "description": "DeepSeek Harness 的桌面客户端，聚合 AI 对话与智能体工作流。",
-  "description_en": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
+  "description_en": "DSHDesktop: DeepSeek Harness Desktop",
   "category": "dev",
   "category_name": "开发编程",
   "aliases": ["ai编程", "deepseek", "agent", "ai助手", "harness"],

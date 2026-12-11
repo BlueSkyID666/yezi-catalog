@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/openclaw/openclaw/main/apps/linux/src-tauri/icons/icon.png",
   "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
   "description": "风靡开源社区的本地优先个人 AI 智能体平台与桌面客户端，支持跨设备网关路由、定时任务与多消息渠道联动。",
-  "description_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+  "description_en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
   "category": "office",
   "category_name": "办公协同",
   "aliases": ["openclaw", "个人ai助手", "ai智能体", "agent", "桌面助手"],

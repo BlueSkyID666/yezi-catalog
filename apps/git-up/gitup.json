@@ -16,7 +16,7 @@
   "stars": 12162,
   "forks": 1514,
   "is_verified": true,
-  "homepage": "http://gitup.co",
+  "homepage": "https://gitup.co",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["GitUp.exe"],

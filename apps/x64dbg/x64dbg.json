@@ -16,7 +16,7 @@
   "stars": 50315,
   "forks": 2948,
   "is_verified": true,
-  "homepage": "http://x64dbg.com",
+  "homepage": "https://x64dbg.com",
   "platforms": ["windows"],
   "identifiers": {
     "windows": ["x64dbg.exe", "x32dbg.exe", "x96dbg.exe"],

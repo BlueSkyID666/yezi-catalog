@@ -16,7 +16,7 @@
   "stars": 13534,
   "forks": 4734,
   "is_verified": true,
-  "homepage": "http://cataclysmdda.org",
+  "homepage": "https://cataclysmdda.org",
   "platforms": ["windows", "macos", "linux", "android"],
   "identifiers": {
     "windows": ["cataclysm-tiles.exe", "cataclysm.exe"],

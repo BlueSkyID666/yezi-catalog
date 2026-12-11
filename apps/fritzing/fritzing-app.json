@@ -16,7 +16,7 @@
   "stars": 4865,
   "forks": 969,
   "is_verified": true,
-  "homepage": "http://fritzing.org",
+  "homepage": "https://fritzing.org",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["Fritzing.exe"],

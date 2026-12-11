@@ -16,7 +16,7 @@
   "stars": 2954,
   "forks": 107,
   "is_verified": true,
-  "homepage": "http://wincompose.info/",
+  "homepage": "https://wincompose.info/",
   "platforms": ["windows"],
   "identifiers": {
     "windows": ["WinCompose.exe"],

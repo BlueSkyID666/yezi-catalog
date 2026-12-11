@@ -1,6 +1,6 @@
 {
   "id": "rime/weasel",
-  "name": "Weasel 小狼毫",
+  "name": "Weasel",
   "owner": "rime",
   "repo": "weasel",
   "icon": "https://raw.githubusercontent.com/rime/weasel/master/resource/weasel.ico",
@@ -9,7 +9,7 @@
   "description_en": "【小狼毫】Rime for Windows",
   "category": "system",
   "category_name": "系统实用",
-  "aliases": ["输入法", "rime", "中文输入"],
+  "aliases": ["输入法", "rime", "中文输入", "小狼毫"],
   "default_version": "0.17.4",
   "added_at": "2026-09-13",
   "license": "GPL-3.0",

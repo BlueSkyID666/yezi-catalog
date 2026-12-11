@@ -16,7 +16,7 @@
   "stars": 6593,
   "forks": 1413,
   "is_verified": true,
-  "homepage": "http://librecad.org/",
+  "homepage": "https://librecad.org/",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["LibreCAD.exe"],

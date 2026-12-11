@@ -92,6 +92,36 @@ export function validateCatalog(catalog) {
       }
     }
 
+    // 1e. 语种检查：description 须为中文简介、description_en 须为英文简介，
+    // 防止中英文互换（herdr 曾将两者写反）或 description_en 误填中文原文。
+    // 专名带少量汉字（如 Rime 的【鼠鬚管】）按比例放行。
+    const countCjk = (s) => (String(s).match(/[\u3400-\u9fff]/g) || []).length;
+    const countLatin = (s) => (String(s).match(/[A-Za-z]/g) || []).length;
+    for (const field of ['description', 'description_en']) {
+      const v = item[field];
+      if (typeof v === 'string' && v !== v.trim()) {
+        warnings.push({ id: item.id, msg: `'${field}' 首尾存在空白字符，建议去除` });
+      }
+    }
+    if (typeof item.description === 'string' && item.description.trim() && countCjk(item.description) === 0) {
+      reportError(item, `'description' 应为中文简介，未检测到汉字（疑似与 'description_en' 写反）`);
+    }
+    if (typeof item.description_en === 'string' && item.description_en.trim()) {
+      const enCjk = countCjk(item.description_en);
+      const enLatin = countLatin(item.description_en);
+      if (enCjk > 0 && enCjk / Math.max(1, enCjk + enLatin) > 0.5) {
+        reportError(item, `'description_en' 应为英文简介，检测到大量汉字（疑似与 'description' 写反或误填中文）`);
+      }
+    }
+    if (
+      typeof item.description === 'string' &&
+      typeof item.description_en === 'string' &&
+      item.description.trim() &&
+      item.description.trim() === item.description_en.trim()
+    ) {
+      reportError(item, `'description' 与 'description_en' 内容相同，英文简介缺失`);
+    }
+
     // 1c. added_at 必须为合法的 YYYY-MM-DD 日期（该应用被收录进 catalog.json 的日期，UTC）
     if (item.added_at !== undefined && item.added_at !== null && item.added_at !== '') {
       if (typeof item.added_at !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(item.added_at)) {

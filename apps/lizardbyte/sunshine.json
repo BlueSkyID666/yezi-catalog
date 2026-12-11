@@ -16,7 +16,7 @@
   "stars": 43423,
   "forks": 2387,
   "is_verified": true,
-  "homepage": "http://app.lizardbyte.dev/Sunshine/",
+  "homepage": "https://app.lizardbyte.dev/Sunshine/",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["Sunshine.exe"],

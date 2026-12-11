@@ -16,7 +16,7 @@
   "stars": 1895,
   "forks": 333,
   "is_verified": true,
-  "homepage": "http://pencil2d.org",
+  "homepage": "https://pencil2d.org",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["pencil.exe"],

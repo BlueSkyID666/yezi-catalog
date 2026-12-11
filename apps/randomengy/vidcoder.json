@@ -16,7 +16,7 @@
   "stars": 867,
   "forks": 53,
   "is_verified": true,
-  "homepage": "http://vidcoder.net",
+  "homepage": "https://vidcoder.net",
   "platforms": ["windows"],
   "identifiers": {
     "windows": ["VidCoder.exe"],

@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/audacity/audacity/master/share/icons/AppIcon/AU4_AppIcon_512x512.png",
   "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
   "description": "最流行的开源音频编辑器，录音、剪辑、降噪与多轨混音。",
-  "description_en": "Audio Editor                                     ",
+  "description_en": "Audio Editor",
   "category": "media",
   "category_name": "影音播放",
   "aliases": ["音频", "录音", "剪辑"],

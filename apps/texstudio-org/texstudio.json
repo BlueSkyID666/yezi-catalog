@@ -16,7 +16,7 @@
   "stars": 3708,
   "forks": 411,
   "is_verified": true,
-  "homepage": "http://www.texstudio.org/",
+  "homepage": "https://www.texstudio.org/",
   "platforms": ["windows", "linux"],
   "identifiers": {
     "windows": ["texstudio.exe"],

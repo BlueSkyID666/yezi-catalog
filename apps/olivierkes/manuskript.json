@@ -16,7 +16,7 @@
   "stars": 2481,
   "forks": 331,
   "is_verified": true,
-  "homepage": "http://www.theologeek.ch/manuskript",
+  "homepage": "https://www.theologeek.ch/manuskript",
   "platforms": ["windows", "linux"],
   "identifiers": {
     "windows": ["manuskript.exe"],

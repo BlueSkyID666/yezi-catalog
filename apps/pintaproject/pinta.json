@@ -16,7 +16,7 @@
   "stars": 4137,
   "forks": 412,
   "is_verified": true,
-  "homepage": "http://www.pinta-project.com/",
+  "homepage": "https://www.pinta-project.com/",
   "platforms": ["windows", "macos"],
   "identifiers": {
     "windows": ["Pinta-arm64.exe"],

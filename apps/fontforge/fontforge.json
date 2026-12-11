@@ -16,7 +16,7 @@
   "stars": 8084,
   "forks": 822,
   "is_verified": true,
-  "homepage": "http://fontforge.github.io/",
+  "homepage": "https://fontforge.github.io/",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["FontForge.exe"],

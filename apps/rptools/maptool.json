@@ -16,7 +16,7 @@
   "stars": 934,
   "forks": 289,
   "is_verified": true,
-  "homepage": "http://rptools.net",
+  "homepage": "https://rptools.net",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["MapTool.exe"],

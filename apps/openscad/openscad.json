@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/openscad/openscad/master/resources/icons/icon.png",
   "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
   "description": "用代码描述三维模型的 CAD 工具，精确参数化设计。",
-  "description_en": "OpenSCAD - The Programmers Solid 3D CAD Modeller  ",
+  "description_en": "OpenSCAD - The Programmers Solid 3D CAD Modeller",
   "category": "graphics",
   "category_name": "图形创作",
   "aliases": ["cad", "3d", "代码建模"],

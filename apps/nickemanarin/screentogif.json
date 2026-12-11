@@ -16,7 +16,7 @@
   "stars": 27942,
   "forks": 2385,
   "is_verified": true,
-  "homepage": "http://www.screentogif.com",
+  "homepage": "https://www.screentogif.com",
   "platforms": ["windows"],
   "identifiers": {
     "windows": ["ScreenToGif.exe"],

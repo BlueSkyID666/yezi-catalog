@@ -16,7 +16,7 @@
   "stars": 816,
   "forks": 92,
   "is_verified": true,
-  "homepage": "http://www.bforartists.de",
+  "homepage": "https://www.bforartists.de",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["bforartists.exe"],

@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/maotoumao/MusicFreeDesktop/master/res/logo.png",
   "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
   "description": "插件化、无广告、可高度定制的开源桌面音乐播放器，支持通过插件自由扩展音源。",
-  "description_en": "插件化、定制化、无广告的免费音乐播放器",
+  "description_en": "A plugin-based, ad-free, highly customizable open-source desktop music player with freely extensible music sources via plugins.",
   "category": "media",
   "category_name": "影音播放",
   "aliases": ["musicfree", "音乐播放器", "插件化音乐", "无广告听歌"],

@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/lyswhut/lx-music-desktop/master/resources/icons/icon.png",
   "icon_bg": "linear-gradient(135deg, #ec4899, #be185d)",
   "description": "洛雪音乐助手桌面版，支持自定义音源脚本、歌单导入、无损音质试听与桌面歌词。",
-  "description_en": "一个基于 Electron 的音乐软件",
+  "description_en": "The desktop version of LX Music, supporting custom music source scripts, playlist import, lossless-quality previews and desktop lyrics.",
   "category": "media",
   "category_name": "影音播放",
   "aliases": ["lx music", "洛雪音乐", "音乐播放器", "桌面歌词", "听歌"],

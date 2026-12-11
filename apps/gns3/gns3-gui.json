@@ -16,7 +16,7 @@
   "stars": 2670,
   "forks": 479,
   "is_verified": true,
-  "homepage": "http://www.gns3.com",
+  "homepage": "https://www.gns3.com",
   "platforms": ["windows", "macos"],
   "identifiers": {
     "windows": ["GNS3.exe"],

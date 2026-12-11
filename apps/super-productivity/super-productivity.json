@@ -16,7 +16,7 @@
   "stars": 23676,
   "forks": 2297,
   "is_verified": true,
-  "homepage": "http://super-productivity.com?ref=github",
+  "homepage": "https://super-productivity.com?ref=github",
   "platforms": ["windows", "macos", "linux", "android"],
   "identifiers": {
     "windows": ["superProductivity.exe"],

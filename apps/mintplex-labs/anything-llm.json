@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/frontend/src/media/logo/anything-llm-icon.png",
   "icon_bg": "linear-gradient(135deg, #d97706, #b45309)",
   "description": "开箱即用的一站式桌面端 AI 知识库与 RAG 客户端，支持本地模型、Agent 与文档问答。",
-  "description_en": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+  "description_en": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
   "category": "office",
   "category_name": "办公协同",
   "aliases": ["anythingllm", "rag", "ai知识库", "大模型客户端", "llm"],

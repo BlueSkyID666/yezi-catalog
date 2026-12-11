@@ -16,7 +16,7 @@
   "stars": 14995,
   "forks": 1377,
   "is_verified": true,
-  "homepage": "http://www.nikse.dk/SubtitleEdit/Help",
+  "homepage": "https://www.nikse.dk/SubtitleEdit/Help",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["SubtitleEdit.exe"],
