@@ -1,0 +1,28 @@
+{
+  "id": "magnitudedev/magnitude",
+  "name": "magnitude",
+  "owner": "magnitudedev",
+  "repo": "magnitude",
+  "icon": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/application-icon.png",
+  "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+  "description": "开源推理引擎，可将模型分布在显卡、内存和固态硬盘上运行，让普通 Mac 和 PC 也能跑模型；支持苹果硅芯片、英伟达、AMD、英特尔平台，甚至仅用 CPU 运行。",
+  "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "category": "dev",
+  "category_name": "开发编程",
+  "aliases": ["magnitude", "magnitudedev/magnitude"],
+  "default_version": "@magnitudedev/cli@0.3.28",
+  "added_at": "2026-12-12",
+  "license": "Apache-2.0",
+  "stars": 17787,
+  "forks": 1530,
+  "is_verified": true,
+  "homepage": "https://magnitude.dev",
+  "platforms": ["windows", "macos", "linux"],
+  "identifiers": {
+    "windows": ["magnitude.exe"],
+    "linux": ["magnitude"],
+    "macos": ["magnitude"],
+    "android": [],
+    "ios": []
+  }
+}
