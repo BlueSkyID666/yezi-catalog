@@ -8,7 +8,6 @@
 
 import path from 'node:path';
 
-// 标准分类映射与中文名称
 export const CATEGORIES = [
   { key: 'system', name: '系统实用', desc: '系统增强、文件管理、快捷启动、压缩工具' },
   { key: 'network', name: '网络工具', desc: '远程桌面、局域网互传、网络工具、下载器' },
@@ -70,7 +69,6 @@ export function scoreIconCandidate(filePath, size, repoName) {
   const ext = path.extname(lower);
   if (ext !== '.png' && ext !== '.svg' && ext !== '.ico') return -100;
 
-  // 排除无关或第三方依赖目录
   if (
     lower.includes('node_modules/') ||
     lower.includes('vendor/') ||
@@ -85,7 +83,6 @@ export function scoreIconCandidate(filePath, size, repoName) {
     return -100;
   }
 
-  // 排除非 Logo 的营销或状态图片
   if (
     lower.includes('screenshot') ||
     lower.includes('preview') ||
@@ -99,7 +96,6 @@ export function scoreIconCandidate(filePath, size, repoName) {
     return -50;
   }
 
-  // 排除节日特殊主题图标（如 aprilfools, xmas）
   if (lower.includes('aprilfools') || lower.includes('xmas') || lower.includes('christmas')) {
     return -30;
   }
@@ -113,7 +109,6 @@ export function scoreIconCandidate(filePath, size, repoName) {
   const filename = path.basename(lower);
   const cleanRepo = (repoName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
-  // 1. 文件名核心匹配
   if (['icon.png', 'app-icon.png', 'app_icon.png', 'logo.png', 'applogo.png'].includes(filename)) {
     score += 100;
   } else if (['icon.svg', 'logo.svg', 'app-icon.svg', 'app_icon.svg'].includes(filename)) {
@@ -126,7 +121,6 @@ export function scoreIconCandidate(filePath, size, repoName) {
     score += 50;
   }
 
-  // 2. 分辨率加权 (优先 512, 256, 1024, large 等高清图)
   if (lower.includes('512') || lower.includes('large') || lower.includes('hi-res') || lower.includes('hires') || lower.includes('1024')) {
     score += 40;
   } else if (lower.includes('256')) {
@@ -141,7 +135,6 @@ export function scoreIconCandidate(filePath, size, repoName) {
     score -= 20;
   }
 
-  // 3. 语义目录加权
   if (lower.startsWith('res/') || lower.startsWith('assets/') || lower.startsWith('resources/') || lower.startsWith('media/') || lower.startsWith('public/')) {
     score += 25;
   }
@@ -156,7 +149,7 @@ export function scoreIconCandidate(filePath, size, repoName) {
 }
 
 /**
- * 通过 jsDelivr 镜像实测图片字节（raw.githubusercontent 在部分网络不可达时用镜像验证）
+ * 拉取图片 URL 并校验响应为 ≥ 300 字节的有效图片（排除 Git LFS 指针等无效响应）。
  */
 export async function verifyImageBytes(url, timeoutMs = 10000) {
   try {
@@ -188,11 +181,10 @@ export function deriveSimpleIconSlugs(repoName) {
 }
 
 /**
- * 探测远程仓库中的高质量 Logo（顺序：品牌库 Simple Icons → 翻全家 Git Trees）
+ * 探测远程仓库中的高质量 Logo（顺序：品牌库 Simple Icons → 仓库 Git Trees）
  * 返回 { url, source, size? }，source ∈ simple-icons | trees，未命中返回 null
  */
 export async function probeRepoLogo(owner, repo, headers, defaultBranch = 'HEAD') {
-  // 1. Simple Icons 品牌库 CDN 探测（由 repo 名派生 slug 候选，命中官方矢量标）
   try {
     const slugCandidates = deriveSimpleIconSlugs(repo);
     for (const slug of slugCandidates) {
@@ -207,11 +199,10 @@ export async function probeRepoLogo(owner, repo, headers, defaultBranch = 'HEAD'
       }
     }
   } catch {
-    // 失败静默降级至后续级别
+    // Simple Icons 不可用时静默降级至 Git Trees 探测
   }
 
-  // 2. 优先调用 GitHub Git Trees API 遍历全量仓库路径进行启发式智能推荐
-  //    (单次调用纵览全库且内置文件字节大小，size ≥ 300 可直接排除 LFS 指针，无需二次请求验证)
+  // Git Trees API 单次调用即可纵览全库且内置字节大小，size ≥ 300 可直接排除 LFS 指针，无需二次请求验证。
   try {
     const treeUrl = `https://api.github.com/repos/${owner}/${repo}/git/trees/${defaultBranch}?recursive=1`;
     const treeRes = await fetch(treeUrl, { headers, signal: AbortSignal.timeout(12000) });
@@ -238,7 +229,7 @@ export async function probeRepoLogo(owner, repo, headers, defaultBranch = 'HEAD'
 }
 
 /**
- * 根据 Release Asset 列表智能推断平台与 Windows / macOS / Linux 标识符
+ * 根据 Release Asset 列表推断支持平台与各端标识符
  */
 export function deducePlatformsAndIdentifiers(repoName, assets) {
   const assetNames = (assets || []).map((a) => (a.name || '').toLowerCase());
@@ -257,7 +248,6 @@ export function deducePlatformsAndIdentifiers(repoName, assets) {
   let macAppGuess = `${repoName}.app`;
   let linuxBinGuess = repoName.toLowerCase();
 
-  // 1. 扫描 Windows 资产
   const hasWinAsset = assetNames.some((n) =>
     n.endsWith('.exe') || n.endsWith('.msi') || n.endsWith('.msix') || n.includes('win64') || n.includes('windows')
   );
@@ -271,7 +261,6 @@ export function deducePlatformsAndIdentifiers(repoName, assets) {
     identifiers.windows.push(winExeGuess);
   }
 
-  // 2. 扫描 macOS 资产
   const hasMacAsset = assetNames.some((n) =>
     n.endsWith('.dmg') || n.endsWith('.pkg') || n.includes('darwin') || n.includes('macos') || n.includes('mac')
   );
@@ -280,7 +269,6 @@ export function deducePlatformsAndIdentifiers(repoName, assets) {
     identifiers.macos.push(macAppGuess);
   }
 
-  // 3. 扫描 Linux 资产
   const hasLinuxAsset = assetNames.some((n) =>
     n.endsWith('.appimage') || n.endsWith('.deb') || n.endsWith('.rpm') || n.includes('linux')
   );
@@ -289,14 +277,12 @@ export function deducePlatformsAndIdentifiers(repoName, assets) {
     identifiers.linux.push(linuxBinGuess);
   }
 
-  // 4. 扫描 Android 资产
   const hasAndroidAsset = assetNames.some((n) => n.endsWith('.apk'));
   if (hasAndroidAsset) {
     platforms.add('android');
     identifiers.android.push(`org.${repoName.toLowerCase()}`);
   }
 
-  // 5. 扫描 iOS 资产
   const hasIosAsset = assetNames.some((n) => n.endsWith('.ipa'));
   if (hasIosAsset) {
     platforms.add('ios');

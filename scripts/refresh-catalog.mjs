@@ -53,7 +53,6 @@ for (let i = 0; i < catalog.length; i++) {
   const { owner, repo } = item;
 
   try {
-    // 1. 获取最新 Star / Fork / Description / License
     const repoUrl = `https://api.github.com/repos/${owner}/${repo}`;
     const repoRes = await fetch(repoUrl, { headers });
 
@@ -73,7 +72,6 @@ for (let i = 0; i < catalog.length; i++) {
         item.description_en = repoData.description;
       }
 
-      // 2. 获取最新 Release Tag
       const releaseUrl = `https://api.github.com/repos/${owner}/${repo}/releases/latest`;
       const relRes = await fetch(releaseUrl, { headers });
       if (relRes.status === 200) {
@@ -99,7 +97,6 @@ for (let i = 0; i < catalog.length; i++) {
   await new Promise((r) => setTimeout(r, 200));
 }
 
-// added_at 写回前断言：若刷新过程中 added_at 被改动或丢失，直接报错退出，绝不写盘。
 for (const item of catalog) {
   const key = `${item.owner}/${item.repo}`.toLowerCase();
   if (item.added_at !== addedAtSnapshot.get(key)) {

@@ -141,7 +141,6 @@ export function buildCatalogFromApps(appsDir = defaultAppsDir, existingMap = new
     items.push(reorderCatalogFields(merged));
   }
 
-  // 排序规则：按收录日期 added_at 升序，同一天按 id 字典序升序
   items.sort((a, b) => {
     const d = (a.added_at || '').localeCompare(b.added_at || '');
     if (d !== 0) return d;
@@ -159,7 +158,6 @@ export function main() {
   const items = buildCatalogFromApps(args.appsDir, existingMap);
   console.log(`📦 已载入 ${items.length} 款独立应用。`);
 
-  // 全量规范校验
   const { errors, warnings } = validateCatalog(items);
   if (warnings.length > 0) {
     for (const w of warnings) console.warn(`⚠️ [${w.id}] ${w.msg}`);

@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
-// 默认校验仓库根 catalog.json；CI 评审 PR 时可用 CATALOG_PATH 指向 PR 版本。
+// 默认校验仓库根 catalog.json；可通过 CATALOG_PATH 覆盖待校验路径。
 const catalogPath = process.env.CATALOG_PATH
   ? path.resolve(process.env.CATALOG_PATH)
   : path.join(rootDir, 'catalog.json');
@@ -63,7 +63,6 @@ export function validateCatalog(catalog) {
       continue;
     }
 
-    // 1. 必填基础字段（description 中文必填，description_en 英文必填）
     const requiredFields = ['id', 'name', 'category', 'description', 'description_en', 'owner', 'repo', 'icon', 'platforms', 'identifiers', 'added_at', 'aliases'];
     for (const field of requiredFields) {
       if (item[field] === undefined || item[field] === null || item[field] === '') {
@@ -71,7 +70,7 @@ export function validateCatalog(catalog) {
       }
     }
 
-    // 1a. 字段顺序必须符合固定 schema（JSON 对象键顺序在解析后保持写入顺序）
+    // JSON 对象键顺序在解析后保持写入顺序，校验其是否符合 FIELD_ORDER。
     const keys = Object.keys(item);
     const actualOrder = keys.filter((k) => KNOWN_FIELDS.has(k));
     const expectedOrder = FIELD_ORDER.filter((k) => actualOrder.includes(k));
@@ -84,7 +83,7 @@ export function validateCatalog(catalog) {
       warnings.push({ id: item.id, msg: `包含未登记字段: ${unknownFields.join(', ')}（如为客户端扩展字段，请同步 FIELD_ORDER）` });
     }
 
-    // 1b. description / description_en 必须为非空字符串（缺失已由必填校验覆盖，此处仅校验类型）
+    // 缺失已由 requiredFields 覆盖，此处仅校验类型与非空白。
     for (const field of ['description', 'description_en']) {
       const v = item[field];
       if (v !== undefined && v !== null && v !== '' && (typeof v !== 'string' || !v.trim())) {
@@ -92,8 +91,8 @@ export function validateCatalog(catalog) {
       }
     }
 
-    // 1e. 语种检查：description 须为中文简介、description_en 须为英文简介，
-    // 防止中英文互换（herdr 曾将两者写反）或 description_en 误填中文原文。
+    // 语种检查：description 须为中文简介、description_en 须为英文简介，
+    // 防止中英文互换（herdr 曾将两者写反）或 description_en 误填中文原文；
     // 专名带少量汉字（如 Rime 的【鼠鬚管】）按比例放行。
     const countCjk = (s) => (String(s).match(/[\u3400-\u9fff]/g) || []).length;
     const countLatin = (s) => (String(s).match(/[A-Za-z]/g) || []).length;
@@ -122,7 +121,7 @@ export function validateCatalog(catalog) {
       reportError(item, `'description' 与 'description_en' 内容相同，英文简介缺失`);
     }
 
-    // 1c. added_at 必须为合法的 YYYY-MM-DD 日期（该应用被收录进 catalog.json 的日期，UTC）
+    // added_at 须为合法 UTC 日期（YYYY-MM-DD）
     if (item.added_at !== undefined && item.added_at !== null && item.added_at !== '') {
       if (typeof item.added_at !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(item.added_at)) {
         reportError(item, `'added_at' 格式不合法 (应为 YYYY-MM-DD，如 2026-10-16)`);
@@ -135,7 +134,6 @@ export function validateCatalog(catalog) {
       }
     }
 
-    // 1d. aliases 必须为数组且元素必须为非空字符串
     if (item.aliases !== undefined && item.aliases !== null) {
       if (!Array.isArray(item.aliases)) {
         reportError(item, `'aliases' 必须是一个数组`);
@@ -148,7 +146,6 @@ export function validateCatalog(catalog) {
       }
     }
 
-    // 2. ID 检查（ADR-0010）：id 必须为小写 owner/repo 全局唯一标识
     if (item.id) {
       if (seenIds.has(item.id.toLowerCase())) {
         reportError(item, `应用 ID '${item.id}' 重复出现`);
@@ -165,12 +162,10 @@ export function validateCatalog(catalog) {
       }
     }
 
-    // 3. Category 检查
     if (item.category && !VALID_CATEGORIES.has(item.category)) {
       warnings.push({ id: item.id, msg: `分类 '${item.category}' 不属于标准分类集合 (${Array.from(VALID_CATEGORIES).join(', ')})` });
     }
 
-    // 4. Platforms 检查
     if (Array.isArray(item.platforms)) {
       if (item.platforms.length === 0) {
         reportError(item, `'platforms' 列表不能为空`);
@@ -184,7 +179,6 @@ export function validateCatalog(catalog) {
       reportError(item, `'platforms' 必须是一个数组`);
     }
 
-    // 5. Identifiers 检查
     if (item.identifiers && typeof item.identifiers === 'object' && !Array.isArray(item.identifiers)) {
       for (const [platform, ids] of Object.entries(item.identifiers)) {
         if (!VALID_PLATFORMS.has(platform)) {
@@ -198,7 +192,6 @@ export function validateCatalog(catalog) {
       reportError(item, `'identifiers' 必须是一个平台对象映射`);
     }
 
-    // 6. Icon URL 检查
     if (item.icon && !/^https?:\/\//.test(item.icon)) {
       reportError(item, `'icon' 必须是以 http:// 或 https:// 开头的合法 URL`);
     }

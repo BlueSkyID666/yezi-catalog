@@ -66,8 +66,9 @@ const STRING_FIELDS = [
   'category', 'license', 'default_version', 'homepage',
 ];
 
-// 更新已有条目时，payload 新增的字段会被对象展开追加到末尾（如 aliases），
-// 这里按 catalog.json 固定顺序重排，避免 --update 产生字段乱序。
+/**
+ * 按 catalog.json 固定字段顺序重排对象键，避免对象展开或补全字段后破坏既定键序。
+ */
 export function reorderCatalogFields(item) {
   const ordered = {};
   for (const key of CATALOG_FIELD_ORDER) {
@@ -413,7 +414,6 @@ export function normalizeItem(raw, today = todayAddedAt(), facts = {}, warnings 
 
   if (!item.icon) reasons.push('缺少可用图标');
 
-  // 白名单输出，丢弃 install_dirs/search_subdirs/publishers 等客户端预填字段。
   const ordered = {};
   for (const key of FIELD_ORDER) {
     if (item[key] !== undefined && item[key] !== null && item[key] !== '') ordered[key] = item[key];
@@ -467,10 +467,6 @@ function parseGitHubIconUrl(url) {
   return null;
 }
 
-/**
- * 三态图标检查：ok=true 可用；ok=false 明确不可用；ok=null 当前网络验证不了。
- * GitHub 托管的图标走 Contents API，避免本地/runner 对 raw 域名的网络差异。
- */
 function isPrivateHost(hostname) {
   const host = String(hostname || '').toLowerCase();
   if (!host) return true;
@@ -481,6 +477,10 @@ function isPrivateHost(hostname) {
   return false;
 }
 
+/**
+ * 三态图标检查：ok=true 可用；ok=false 明确不可用；ok=null 当前网络验证不了。
+ * GitHub 托管的图标走 Contents API，避免本地/runner 对 raw 域名的网络差异。
+ */
 async function inspectImage(url, headers) {
   let parsed;
   try {
