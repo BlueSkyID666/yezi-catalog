@@ -142,8 +142,8 @@ export function buildCatalogFromApps(appsDir = defaultAppsDir, existingMap = new
   }
 
   items.sort((a, b) => {
-    const d = (a.added_at || '').localeCompare(b.added_at || '');
-    if (d !== 0) return d;
+    const dateCmp = (a.added_at || '').localeCompare(b.added_at || '');
+    if (dateCmp !== 0) return dateCmp;
     return (a.id || '').localeCompare(b.id || '');
   });
 

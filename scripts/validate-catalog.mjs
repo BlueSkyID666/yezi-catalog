@@ -85,8 +85,8 @@ export function validateCatalog(catalog) {
 
     // 缺失已由 requiredFields 覆盖，此处仅校验类型与非空白。
     for (const field of ['description', 'description_en']) {
-      const v = item[field];
-      if (v !== undefined && v !== null && v !== '' && (typeof v !== 'string' || !v.trim())) {
+      const value = item[field];
+      if (value !== undefined && value !== null && value !== '' && (typeof value !== 'string' || !value.trim())) {
         reportError(item, `'${field}' 必须是非空字符串`);
       }
     }
@@ -97,8 +97,8 @@ export function validateCatalog(catalog) {
     const countCjk = (s) => (String(s).match(/[\u3400-\u9fff]/g) || []).length;
     const countLatin = (s) => (String(s).match(/[A-Za-z]/g) || []).length;
     for (const field of ['description', 'description_en']) {
-      const v = item[field];
-      if (typeof v === 'string' && v !== v.trim()) {
+      const value = item[field];
+      if (typeof value === 'string' && value !== value.trim()) {
         warnings.push({ id: item.id, msg: `'${field}' 首尾存在空白字符，建议去除` });
       }
     }
@@ -121,7 +121,6 @@ export function validateCatalog(catalog) {
       reportError(item, `'description' 与 'description_en' 内容相同，英文简介缺失`);
     }
 
-    // added_at 须为合法 UTC 日期（YYYY-MM-DD）
     if (item.added_at !== undefined && item.added_at !== null && item.added_at !== '') {
       if (typeof item.added_at !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(item.added_at)) {
         reportError(item, `'added_at' 格式不合法 (应为 YYYY-MM-DD，如 2026-10-16)`);
