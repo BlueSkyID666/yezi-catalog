@@ -1,7 +1,7 @@
 # YeZi Catalog
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/superMC5657/yezi/main/src-tauri/icons/128x128.png" width="96" height="96" alt="YeZi Logo" />
+  <img src="https://raw.githubusercontent.com/superMC5657/yezi/main/assets/brand/icons/128x128.png" width="96" height="96" alt="YeZi Logo" />
 </p>
 
 <p align="center">
