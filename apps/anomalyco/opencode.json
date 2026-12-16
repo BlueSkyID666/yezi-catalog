@@ -3,7 +3,7 @@
   "name": "opencode",
   "owner": "anomalyco",
   "repo": "opencode",
-  "icon": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/desktop/icons/dev/icon.png",
+  "icon": "https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/desktop/apps/desktop/assets/icon-prod/icon.png",
   "icon_bg": "linear-gradient(135deg, #2563eb, #1d4ed8)",
   "description": "开源 AI 编程智能体，在终端内协作写码，支持多种大模型后端。",
   "description_en": "The open source coding agent.",

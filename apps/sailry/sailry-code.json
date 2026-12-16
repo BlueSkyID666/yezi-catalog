@@ -3,7 +3,7 @@
   "name": "sailry-code",
   "owner": "sailry",
   "repo": "sailry-code",
-  "icon": "https://raw.githubusercontent.com/sailry/sailry-code/main/apps/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+  "icon": "https://raw.githubusercontent.com/sailry/sailry-code/main/apps/mobile/icon.png",
   "icon_bg": "linear-gradient(135deg, #475569, #334155)",
   "description": "纯 Go 原生 GPU 渲染 AI 编程工作站与多 Bot 团队协作台（告别 Electron，内置 Git/DB/SSH 工作台，支持端到端 P2P 手机远控）",
   "description_en": "Pure-Go native GPU AI coding workstation & multi-Bot team desk (zero Electron, Git/DB/SSH workbench, E2E P2P mobile control)",
