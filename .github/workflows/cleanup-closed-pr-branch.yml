@@ -1,0 +1,55 @@
+name: Cleanup Closed PR Branch
+
+# 清理未合并直接关闭的自动化 PR 残留分支（GITHUB_TOKEN 关闭的 PR 受防递归限制不会触发）。
+
+on:
+  pull_request_target:
+    types: [closed]
+
+permissions: {}
+
+concurrency:
+  group: cleanup-closed-pr-branch-${{ github.event.pull_request.head.repo.id || 'none' }}-${{ github.event.pull_request.head.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    name: Delete unmerged automation branch
+    if: >-
+      github.event.pull_request.merged == false &&
+      github.event.pull_request.head.repo != null &&
+      github.event.pull_request.head.repo.id == github.event.repository.id &&
+      (startsWith(github.event.pull_request.head.ref, 'catalog/issue-') ||
+       github.event.pull_request.head.ref == 'chore/refresh-baseline' ||
+       startsWith(github.event.pull_request.head.ref, 'chore/build-catalog-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: read
+    env:
+      REPO: ${{ github.repository }}
+      HEAD_REF: ${{ github.event.pull_request.head.ref }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Delete head branch
+        run: |
+          set -euo pipefail
+          [[ "$HEAD_REF" =~ ^(catalog/issue-[0-9]+|chore/refresh-baseline|chore/build-catalog-[0-9]+)$ ]] || exit 0
+
+          open_count=$(gh api -X GET "repos/$REPO/pulls" -f state=open -f head="${REPO%%/*}:${HEAD_REF}" -f per_page=1 --jq 'length')
+          [ "$open_count" = "0" ] || exit 0
+
+          current_sha=$(gh api "repos/$REPO/git/matching-refs/heads/$HEAD_REF" \
+            | jq -r --arg r "refs/heads/$HEAD_REF" 'map(select(.ref == $r)) | .[0].object.sha // ""')
+          [ -n "$current_sha" ] && [ "$current_sha" = "$HEAD_SHA" ] || exit 0
+
+          err=$(mktemp)
+          trap 'rm -f "$err"' EXIT
+          if ! gh api -X DELETE "repos/$REPO/git/refs/heads/$HEAD_REF" 2>"$err"; then
+            grep -qi "Reference does not exist" "$err" && exit 0
+            cat "$err" >&2
+            exit 1
+          fi
+          echo "已删除残留分支：$HEAD_REF ($HEAD_SHA)"

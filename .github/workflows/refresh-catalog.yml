@@ -104,15 +104,16 @@ jobs:
       - name: Merge refresh PR
         if: steps.commit.outputs.changed == 'true'
         run: |
-          set +e
+          set -euo pipefail
           pr_url="${{ steps.pr.outputs.url }}"
-          if [ "$AUTO_MERGE_MODE" = "native" ]; then
-            gh pr merge "$pr_url" --repo "$REPO" --auto --squash --delete-branch
-          else
-            gh pr merge "$pr_url" --repo "$REPO" --squash --delete-branch
+          merge_json=$(node scripts/merge-pr.mjs \
+            --pr "$pr_url" --repo "$REPO" --mode "$AUTO_MERGE_MODE" --head-sha "${{ steps.push.outputs.sha }}")
+          echo "merge-pr result: $merge_json"
+          merge_status=$(printf '%s' "$merge_json" | jq -r '.status // "failed"')
+          merge_state=$(printf '%s' "$merge_json" | jq -r '.mergeStateStatus // "UNKNOWN"')
+          reason=$(printf '%s' "$merge_json" | jq -r '.reason // ""')
+          if [ "$merge_status" = "auto_merge_enabled" ]; then
+            echo "已开启 refresh PR 自动合并（当前状态：${merge_state}）：$pr_url"
+          elif [ "$merge_status" != "merged" ]; then
+            echo "::warning::refresh PR 暂未合并（状态：${merge_state}，原因：${reason}）：$pr_url"
           fi
-          code=$?
-          if [ "$code" != "0" ]; then
-            echo "::warning::refresh PR 暂未合并（可能需要 update-branch 或人工处理）：$pr_url"
-          fi
-          exit 0

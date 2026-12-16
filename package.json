@@ -8,7 +8,7 @@
     "ingest": "node scripts/ingest-issue.mjs",
     "refresh": "node scripts/refresh-catalog.mjs",
     "test": "node scripts/validate-catalog.mjs",
-    "test:ingest": "node --test scripts/ingest-issue.test.mjs",
+    "test:unit": "node --test",
     "validate": "node scripts/validate-catalog.mjs"
   },
   "keywords": [

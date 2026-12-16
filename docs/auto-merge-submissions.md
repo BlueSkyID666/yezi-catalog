@@ -32,7 +32,7 @@ YeZi 客户端提交收录申请时，会生成正文包含 `### payload_json` �
 3. **合并策略（默认人工确认）**：
    - 仓库变量 `AUTO_MERGE_POLICY` 默认为 `manual`：PR 绿标就绪后由维护者人工点击 Merge；
    - 若存在低星、非 OSI 协议、fork、无二进制 Release 或缺图标等情况，会自动打上 `needs-review` 标签并列出原因；
-   - 维护者给 Issue 贴 `auto-merge` 标签（且无 `needs-review`）时，允许流水线自动 squash merge 并关闭原 Issue。
+   - 维护者给 Issue 贴 `auto-merge` 标签（且无 `needs-review`）时，经 `scripts/merge-pr.mjs` 安全合并：`CLEAN` 时直接 squash merge（绑定 `--match-head-commit`）并关闭 Issue；`BLOCKED`/`BEHIND` 时仅启用原生 auto-merge（不提前关闭 Issue，待真正合入后由 `Closes #N` 关闭）；非 `CLEAN` 报错绝不回退直接合并，防止管理员 PAT 绕过 ruleset。
 
 ### 路径 B：人工提交 PR（`catalog-gate.yml`）
 
@@ -48,7 +48,8 @@ YeZi 客户端提交收录申请时，会生成正文包含 `### payload_json` �
 | 工作流 | 触发时机 | 职责 |
 | --- | --- | --- |
 | `build-catalog.yml` | 每天 00:00 UTC / 手动 | 执行 `node scripts/build-catalog.mjs` 将 `apps/` 增量编译生成根目录 `catalog.json` 并提交入库 |
-| `refresh-catalog.yml` | 定时 `Build Catalog` 成功后 / 手动 | 运行 `refresh-catalog.mjs` 更新 `stars` / `forks` / `license` / `description_en` / `default_version`（不改动 `added_at`），通过 PR + `catalog-ingest` 合入 |
+| `refresh-catalog.yml` | 定时 `Build Catalog` 成功后 / 手动 | 运行 `refresh-catalog.mjs` 更新 `stars` / `forks` / `default_version`（缺失时兜底补全 `license` / `description_en`，绝不改动 `added_at`），通过 PR + `catalog-ingest` 并经 `scripts/merge-pr.mjs` 安全合入 |
+| `cleanup-closed-pr-branch.yml` | 未合并关闭 PR 时（`pull_request_target`） | 校验同仓库、严格分支白名单（`catalog/issue-<N>` / `chore/refresh-baseline` / `chore/build-catalog-<ts>`）、无同仓库打开 PR 且 head SHA 未变化后，幂等删除残留远端分支 |
 
 ---
 

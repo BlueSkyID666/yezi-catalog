@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="./catalog.json"><img src="https://img.shields.io/badge/Apps-358-blue.svg" alt="Apps Count" /></a>
+  <a href="./catalog.json"><img src="https://img.shields.io/badge/Apps-439-blue.svg" alt="Apps Count" /></a>
   <a href="./scripts/validate-catalog.mjs"><img src="https://img.shields.io/badge/Validation-Passing-brightgreen.svg" alt="Validation" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License" /></a>
 </p>
@@ -92,7 +92,7 @@ yezi-catalog/
 ├── apps/                  # 【唯一真源】按 <owner>/<repo>.json 拆分的独立应用清单，PR 只改对应文件
 ├── scripts/               # 维护脚本（编译、校验、Issue 入库、定时保鲜）与单元测试
 │   └── lib/               # 共享核心库（分类定义、图标探测评分、平台推断、JSON 格式化）
-├── .github/workflows/     # GitHub Actions 自动化流水线（Issue 转 PR、PR 门禁、自动编译、每日保鲜）
+├── .github/workflows/     # GitHub Actions 自动化流水线（Issue 转 PR、PR 门禁、自动编译、每日保鲜、未合并 PR 删分支）
 ├── docs/                  # 自动化收录与门禁机制说明文档
 ├── catalog.json           # 【编译产物】由 scripts/build-catalog.mjs 从 apps/ 自动汇总，供客户端拉取
 ├── AGENTS.md              # 维护者与 AI 代理操作规范
@@ -112,6 +112,7 @@ yezi-catalog/
 | `scripts/build-catalog.mjs` | **聚合编译器**：扫描 `apps/<owner>/<repo>.json` 独立清单，校验排序后编译生成根目录 `catalog.json` |
 | `scripts/lib/catalog-shared.mjs` | **共享核心库**：分类定义、图标评分器、平台/标识符推断、JSON 排版格式化 |
 | `scripts/refresh-catalog.mjs` | **数据保鲜**：定时（CI）或手动刷新全部应用 Stars / Forks / 最新 Release Tag |
+| `scripts/merge-pr.mjs` | **PR 安全合并**：CI 自动合并辅助脚本，轮询等待状态稳定并按 `mergeStateStatus` 决策合并或启用原生 auto-merge，防止意外 bypass ruleset |
 | `scripts/validate-catalog.mjs` | **规范校验**：检查必填字段、ID 唯一性、分类/平台合法性、图标 URL 格式，PR 自动化检查即此脚本 |
 
 ### 常用命令
@@ -123,8 +124,8 @@ pnpm build
 # 校验 catalog.json 格式与数据合法性
 pnpm test
 
-# 运行单测
-pnpm test:ingest
+# 运行全部脚本单元测试
+pnpm test:unit
 
 # 批量保鲜（自动获取最新 Stars、Forks 与 Release Tag）
 pnpm refresh
