@@ -3,7 +3,7 @@
   "name": "GoldenDict-ng",
   "owner": "xiaoyifang",
   "repo": "goldendict-ng",
-  "icon": "https://raw.githubusercontent.com/xiaoyifang/goldendict-ng/staged/icons/icon.svg",
+  "icon": "https://raw.githubusercontent.com/xiaoyifang/goldendict-ng/staged/icons/programicon.png",
   "icon_bg": "linear-gradient(135deg, #0d9488, #0f766e)",
   "description": "现代维护的 GoldenDict 分支，支持 MDX 等海量词典格式。",
   "description_en": "The Next Generation GoldenDict",

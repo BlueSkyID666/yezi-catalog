@@ -3,7 +3,7 @@
   "name": "Arx Libertatis",
   "owner": "arx",
   "repo": "ArxLibertatis",
-  "icon": "https://raw.githubusercontent.com/arx/ArxLibertatis/master/data/icons/arx-libertatis-logo.svg",
+  "icon": "https://raw.githubusercontent.com/arx/ArxLibertatisData/master/icons/arx-libertatis-256.png",
   "icon_bg": "linear-gradient(135deg, #e11d48, #be123c)",
   "description": "Arx Fatalis 跨平台开源重实现，沉浸式第一人称 RPG。",
   "description_en": "Cross-platform port of Arx Fatalis, a first-person role-playing game",
