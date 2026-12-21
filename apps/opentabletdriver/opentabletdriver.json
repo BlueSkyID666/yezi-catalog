@@ -17,11 +17,11 @@
   "forks": 578,
   "is_verified": true,
   "homepage": "https://opentabletdriver.net/",
-  "platforms": ["linux"],
+  "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": [],
+    "windows": ["OpenTabletDriver.UX.Wpf.exe", "OpenTabletDriver.exe"],
     "linux": ["opentabletdriver"],
-    "macos": [],
+    "macos": ["OpenTabletDriver.app"],
     "android": [],
     "ios": []
   }

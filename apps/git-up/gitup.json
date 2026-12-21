@@ -17,10 +17,10 @@
   "forks": 1514,
   "is_verified": true,
   "homepage": "https://gitup.co",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["macos"],
   "identifiers": {
-    "windows": ["GitUp.exe"],
-    "linux": ["gitup"],
+    "windows": [],
+    "linux": [],
     "macos": ["GitUp.app"],
     "android": [],
     "ios": []

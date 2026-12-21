@@ -19,7 +19,7 @@
   "homepage": "https://opencode.ai",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["opencode-desktop-win-arm64.exe"],
+    "windows": ["opencode.exe", "OpenCode.exe"],
     "linux": ["opencode"],
     "macos": ["opencode.app"],
     "android": [],

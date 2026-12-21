@@ -17,9 +17,9 @@
   "forks": 180,
   "is_verified": true,
   "homepage": "https://pegasus-frontend.org",
-  "platforms": ["macos", "linux", "android"],
+  "platforms": ["windows", "macos", "linux", "android"],
   "identifiers": {
-    "windows": [],
+    "windows": ["pegasus-fe.exe"],
     "linux": ["pegasus-frontend"],
     "macos": ["pegasus-frontend.app"],
     "android": ["org.pegasus-frontend"],

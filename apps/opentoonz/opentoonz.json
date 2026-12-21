@@ -5,7 +5,7 @@
   "repo": "opentoonz",
   "icon": "https://raw.githubusercontent.com/opentoonz/opentoonz/master/toonz/sources/xdg-data/io.github.OpenToonz.png",
   "icon_bg": "linear-gradient(135deg, #8b5cf6, #6d28d9)",
-  "description": "吉卜力参与开发的 professional 二维动画制作软件。",
+  "description": "吉卜力参与开发的专业二维动画制作软件。",
   "description_en": "OpenToonz - An open-source full-featured 2D animation creation software",
   "category": "graphics",
   "category_name": "图形创作",

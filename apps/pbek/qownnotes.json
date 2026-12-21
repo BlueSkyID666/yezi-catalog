@@ -17,9 +17,9 @@
   "forks": 497,
   "is_verified": true,
   "homepage": "https://www.qownnotes.org/",
-  "platforms": ["macos", "linux"],
+  "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": [],
+    "windows": ["QOwnNotes.exe"],
     "linux": ["qownnotes"],
     "macos": ["QOwnNotes.app"],
     "android": [],

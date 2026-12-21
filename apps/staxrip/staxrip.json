@@ -17,11 +17,11 @@
   "forks": 151,
   "is_verified": true,
   "homepage": "https://github.com/staxrip/staxrip",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["windows"],
   "identifiers": {
     "windows": ["staxrip.exe"],
-    "linux": ["staxrip"],
-    "macos": ["staxrip.app"],
+    "linux": [],
+    "macos": [],
     "android": [],
     "ios": []
   }

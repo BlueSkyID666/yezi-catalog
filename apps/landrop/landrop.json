@@ -17,9 +17,9 @@
   "forks": 500,
   "is_verified": true,
   "homepage": "https://landrop.app/",
-  "platforms": ["macos", "linux"],
+  "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": [],
+    "windows": ["LANDrop.exe"],
     "linux": ["landrop"],
     "macos": ["LANDrop.app"],
     "android": [],

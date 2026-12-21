@@ -19,7 +19,7 @@
   "homepage": "https://mqttx.app",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["mqttx-cli-win-arm64.exe"],
+    "windows": ["MQTTX.exe", "mqttx-cli.exe"],
     "linux": ["mqttx"],
     "macos": ["MQTTX.app"],
     "android": [],

@@ -17,11 +17,11 @@
   "forks": 1054,
   "is_verified": true,
   "homepage": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["windows"],
   "identifiers": {
     "windows": ["LibreHardwareMonitor.exe"],
-    "linux": ["librehardwaremonitor"],
-    "macos": ["LibreHardwareMonitor.app"],
+    "linux": [],
+    "macos": [],
     "android": [],
     "ios": []
   }

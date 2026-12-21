@@ -19,7 +19,7 @@
   "homepage": "https://www.tagspaces.org",
   "platforms": ["windows", "macos", "linux", "android"],
   "identifiers": {
-    "windows": ["tagspaces-win-arm64.exe"],
+    "windows": ["tagspaces.exe", "TagSpaces.exe"],
     "linux": ["tagspaces"],
     "macos": ["tagspaces.app"],
     "android": ["org.tagspaces"],

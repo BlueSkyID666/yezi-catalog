@@ -17,11 +17,11 @@
   "forks": 440,
   "is_verified": true,
   "homepage": "https://winscp.net",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["windows"],
   "identifiers": {
     "windows": ["winscp.exe"],
-    "linux": ["winscp"],
-    "macos": ["winscp.app"],
+    "linux": [],
+    "macos": [],
     "android": [],
     "ios": []
   }

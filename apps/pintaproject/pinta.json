@@ -19,7 +19,7 @@
   "homepage": "https://www.pinta-project.com/",
   "platforms": ["windows", "macos"],
   "identifiers": {
-    "windows": ["Pinta-arm64.exe"],
+    "windows": ["Pinta.exe"],
     "linux": [],
     "macos": ["Pinta.app"],
     "android": [],

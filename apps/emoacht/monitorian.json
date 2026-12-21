@@ -17,11 +17,11 @@
   "forks": 233,
   "is_verified": true,
   "homepage": "https://www.microsoft.com/store/apps/9nw33j738bl0",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["windows"],
   "identifiers": {
     "windows": ["Monitorian.exe"],
-    "linux": ["monitorian"],
-    "macos": ["Monitorian.app"],
+    "linux": [],
+    "macos": [],
     "android": [],
     "ios": []
   }

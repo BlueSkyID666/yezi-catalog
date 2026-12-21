@@ -17,9 +17,9 @@
   "forks": 2082,
   "is_verified": true,
   "homepage": "https://mixxx.org",
-  "platforms": ["macos", "linux"],
+  "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": [],
+    "windows": ["mixxx.exe"],
     "linux": ["mixxx"],
     "macos": ["mixxx.app"],
     "android": [],

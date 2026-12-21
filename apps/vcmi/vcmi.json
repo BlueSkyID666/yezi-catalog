@@ -19,7 +19,7 @@
   "homepage": "https://vcmi.eu/",
   "platforms": ["windows", "macos", "linux", "android", "ios"],
   "identifiers": {
-    "windows": ["VCMI-Windows-arm64.exe"],
+    "windows": ["VCMI_launcher.exe", "VCMI_client.exe"],
     "linux": ["vcmi"],
     "macos": ["vcmi.app"],
     "android": ["org.vcmi"],

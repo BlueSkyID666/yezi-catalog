@@ -17,10 +17,10 @@
   "forks": 744,
   "is_verified": true,
   "homepage": "https://onionshare.org/",
-  "platforms": ["windows", "macos"],
+  "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["onionshare.exe"],
-    "linux": [],
+    "linux": ["onionshare"],
     "macos": ["onionshare.app"],
     "android": [],
     "ios": []

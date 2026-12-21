@@ -17,10 +17,10 @@
   "forks": 341,
   "is_verified": true,
   "homepage": "https://sequel-ace.com",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["macos"],
   "identifiers": {
-    "windows": ["Sequel-Ace.exe"],
-    "linux": ["sequel-ace"],
+    "windows": [],
+    "linux": [],
     "macos": ["Sequel-Ace.app"],
     "android": [],
     "ios": []

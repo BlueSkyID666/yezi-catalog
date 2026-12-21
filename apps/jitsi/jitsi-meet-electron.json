@@ -6,7 +6,7 @@
   "icon": "https://raw.githubusercontent.com/jitsi/jitsi-meet-electron/master/resources/icon.png",
   "icon_bg": "linear-gradient(135deg, #0284c7, #0369a1)",
   "description": "开源视频会议桌面客户端，无需注册即可加密会议与屏幕共享。",
-  "description_en": "Jitsi Meet desktop application powered by :electron:",
+  "description_en": "Jitsi Meet desktop application powered by Electron",
   "category": "network",
   "category_name": "网络工具",
   "aliases": ["视频会议", "会议", "zoom"],

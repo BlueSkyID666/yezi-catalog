@@ -17,11 +17,11 @@
   "forks": 1279,
   "is_verified": true,
   "homepage": "https://translucenttb.github.io",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["windows"],
   "identifiers": {
     "windows": ["TranslucentTB.exe"],
-    "linux": ["translucenttb"],
-    "macos": ["TranslucentTB.app"],
+    "linux": [],
+    "macos": [],
     "android": [],
     "ios": []
   }

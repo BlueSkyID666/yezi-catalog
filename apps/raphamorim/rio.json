@@ -19,7 +19,7 @@
   "homepage": "https://rioterm.com",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["rio-portable-aarch64.exe"],
+    "windows": ["rio.exe"],
     "linux": ["rio"],
     "macos": ["rio.app"],
     "android": [],

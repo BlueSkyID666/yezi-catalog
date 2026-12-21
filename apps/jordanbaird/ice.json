@@ -17,10 +17,10 @@
   "forks": 1056,
   "is_verified": true,
   "homepage": "https://icemenubar.app",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["macos"],
   "identifiers": {
-    "windows": ["Ice.exe"],
-    "linux": ["ice"],
+    "windows": [],
+    "linux": [],
     "macos": ["Ice.app"],
     "android": [],
     "ios": []

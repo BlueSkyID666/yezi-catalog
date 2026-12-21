@@ -17,11 +17,11 @@
   "forks": 2837,
   "is_verified": true,
   "homepage": "https://github.com/netchx/netch",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["windows"],
   "identifiers": {
     "windows": ["netch.exe"],
-    "linux": ["netch"],
-    "macos": ["netch.app"],
+    "linux": [],
+    "macos": [],
     "android": [],
     "ios": []
   }

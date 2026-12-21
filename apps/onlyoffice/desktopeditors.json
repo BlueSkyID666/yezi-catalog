@@ -19,7 +19,7 @@
   "homepage": "https://www.onlyoffice.com",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["DesktopEditors_arm64.exe"],
+    "windows": ["DesktopEditors.exe"],
     "linux": ["desktopeditors"],
     "macos": ["DesktopEditors.app"],
     "android": [],

@@ -17,12 +17,12 @@
   "forks": 791,
   "is_verified": true,
   "homepage": "https://netnewswire.com/",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["macos", "ios"],
   "identifiers": {
-    "windows": ["NetNewsWire.exe"],
-    "linux": ["netnewswire"],
+    "windows": [],
+    "linux": [],
     "macos": ["NetNewsWire.app"],
     "android": [],
-    "ios": []
+    "ios": ["com.ranchero.NetNewsWire.iOS"]
   }
 }

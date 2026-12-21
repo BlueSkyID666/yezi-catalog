@@ -5,7 +5,7 @@
   "repo": "windhawk",
   "icon": "https://raw.githubusercontent.com/ramensoftware/windhawk/main/src/windhawk-core/ui/icons/icon.ico",
   "icon_bg": "linear-gradient(135deg, #475569, #334155)",
-  "description": "为 Windows 系统与应用安装社区调制片 memorized mod 的平台，深度自定义任务栏与资源管理器。",
+  "description": "为 Windows 系统与应用安装社区模组（Mod）的平台，深度自定义任务栏与资源管理器。",
   "description_en": "The customization marketplace for Windows programs: https://windhawk.net/",
   "category": "system",
   "category_name": "系统实用",

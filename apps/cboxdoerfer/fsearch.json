@@ -17,11 +17,11 @@
   "forks": 302,
   "is_verified": true,
   "homepage": "https://github.com/cboxdoerfer/fsearch",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["linux"],
   "identifiers": {
-    "windows": ["fsearch.exe"],
+    "windows": [],
     "linux": ["fsearch"],
-    "macos": ["fsearch.app"],
+    "macos": [],
     "android": [],
     "ios": []
   }

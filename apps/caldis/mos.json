@@ -17,10 +17,10 @@
   "forks": 711,
   "is_verified": true,
   "homepage": "https://mos.caldis.me",
-  "platforms": ["windows", "macos", "linux"],
+  "platforms": ["macos"],
   "identifiers": {
-    "windows": ["Mos.exe"],
-    "linux": ["mos"],
+    "windows": [],
+    "linux": [],
     "macos": ["Mos.app"],
     "android": [],
     "ios": []

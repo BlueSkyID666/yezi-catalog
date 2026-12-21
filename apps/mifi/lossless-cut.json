@@ -17,9 +17,9 @@
   "forks": 2330,
   "is_verified": true,
   "homepage": "https://losslesscut.app/",
-  "platforms": ["macos", "linux"],
+  "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": [],
+    "windows": ["LosslessCut.exe"],
     "linux": ["lossless-cut"],
     "macos": ["lossless-cut.app"],
     "android": [],

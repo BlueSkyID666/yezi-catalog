@@ -17,10 +17,10 @@
   "forks": 126,
   "is_verified": true,
   "homepage": "https://rednotebook.app",
-  "platforms": ["windows"],
+  "platforms": ["windows", "linux"],
   "identifiers": {
     "windows": ["rednotebook.exe"],
-    "linux": [],
+    "linux": ["rednotebook"],
     "macos": [],
     "android": [],
     "ios": []
