@@ -335,21 +335,19 @@ export function normalizeItem(raw, today = todayAddedAt(), facts = {}, warnings 
   item.category_name = matched.name;
   item.icon_bg = item.icon_bg || CATEGORY_GRADIENTS[item.category];
 
-  if (Array.isArray(item.aliases)) {
-    item.aliases = [...new Set(
-      item.aliases
-        .filter((alias) => typeof alias === 'string' && alias.trim())
-        .map((alias) => alias.trim())
-    )].slice(0, MAX_ALIASES);
-  } else {
-    const fallback = [];
-    if (typeof item.name === 'string' && item.name.trim()) {
-      fallback.push(item.name.trim().toLowerCase());
-    }
-    if (typeof repo?.name === 'string' && repo.name.trim()) {
-      fallback.push(repo.name.trim().toLowerCase());
-    }
-    item.aliases = [...new Set(fallback)];
+  const candidates = Array.isArray(item.aliases)
+    ? item.aliases
+    : [item.name, repo?.name].map((name) => typeof name === 'string' ? name.toLowerCase() : '');
+  const seenAliases = new Set([item.id]);
+  item.aliases = [];
+  for (const candidate of candidates) {
+    if (typeof candidate !== 'string') continue;
+    const alias = candidate.trim();
+    const key = alias.toLowerCase();
+    if (!key || seenAliases.has(key)) continue;
+    seenAliases.add(key);
+    item.aliases.push(alias);
+    if (item.aliases.length === MAX_ALIASES) break;
   }
 
   const apiVersion = release && typeof release.tag_name === 'string' ? release.tag_name.trim() : '';

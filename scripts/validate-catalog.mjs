@@ -137,10 +137,17 @@ export function validateCatalog(catalog) {
       if (!Array.isArray(item.aliases)) {
         reportError(item, `'aliases' 必须是一个数组`);
       } else {
+        const seenAliases = new Set([String(item.id ?? '').toLowerCase()]);
         for (const alias of item.aliases) {
           if (typeof alias !== 'string' || !alias.trim()) {
             reportError(item, `'aliases' 包含无效别名 (必须是非空字符串)`);
+            continue;
           }
+          const key = alias.trim().toLowerCase();
+          if (seenAliases.has(key)) {
+            reportError(item, `'aliases' 与应用 ID 或其他别名重复：${alias}`);
+          }
+          seenAliases.add(key);
         }
       }
     }

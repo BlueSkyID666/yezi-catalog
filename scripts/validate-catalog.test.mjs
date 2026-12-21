@@ -61,3 +61,10 @@ test('正常条目通过且简介首尾空白仅警告', () => {
   const { warnings } = validateCatalog([makeItem({ description_en: 'A demo app ' })]);
   assert.ok(warnings.some((w) => w.msg.includes('空白')));
 });
+
+test('别名忽略大小写和首尾空白后不得与 ID 或其他别名重合', () => {
+  for (const aliases of [[' Test/Demo '], ['demo', ' DEMO ']]) {
+    const { errors } = validateCatalog([makeItem({ aliases })]);
+    assert.ok(errors.some((e) => e.msg.includes('aliases')));
+  }
+});

@@ -9,7 +9,7 @@
   "description_en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "category": "media",
   "category_name": "影音播放",
-  "aliases": ["voicestudio", "debpalash/voicestudio"],
+  "aliases": ["voicestudio"],
   "default_version": "v0.5.8",
   "added_at": "2026-10-20",
   "license": "AGPL-3.0",

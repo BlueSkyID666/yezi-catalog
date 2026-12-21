@@ -9,7 +9,7 @@
   "description_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["open-code-review", "alibaba/open-code-review"],
+  "aliases": ["open-code-review"],
   "default_version": "v1.14.9",
   "added_at": "2026-12-08",
   "license": "Apache-2.0",

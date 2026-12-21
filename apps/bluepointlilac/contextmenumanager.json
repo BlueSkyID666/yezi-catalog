@@ -9,7 +9,7 @@
   "description_en": "A clean, no-frills Windows context menu manager",
   "category": "system",
   "category_name": "系统实用",
-  "aliases": ["contextmenumanager", "bluepointlilac/contextmenumanager"],
+  "aliases": ["contextmenumanager"],
   "default_version": "3.3.3.1",
   "added_at": "2026-12-08",
   "license": "GPL-3.0",

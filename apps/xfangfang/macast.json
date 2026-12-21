@@ -9,7 +9,7 @@
   "description_en": "Macast is a cross-platform application which using mpv as DLNA Media Renderer.",
   "category": "media",
   "category_name": "影音播放",
-  "aliases": ["macast", "xfangfang/macast"],
+  "aliases": ["macast"],
   "default_version": "v0.7",
   "added_at": "2026-12-08",
   "license": "GPL-3.0",

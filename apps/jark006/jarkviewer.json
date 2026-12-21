@@ -9,7 +9,7 @@
   "description_en": "fast image viewer that supports a wide range of emerging image formats such as AVIF, HEIC, JPEG-XL, and Live Photos!",
   "category": "graphics",
   "category_name": "图形创作",
-  "aliases": ["jarkviewer", "jark006/jarkviewer"],
+  "aliases": ["jarkviewer"],
   "default_version": "v2.0",
   "added_at": "2026-12-08",
   "license": "GPL-3.0",

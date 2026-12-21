@@ -9,7 +9,7 @@
   "description_en": "the runtime your coding agents live on",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["herdr", "herdrdev/herdr"],
+  "aliases": ["herdr"],
   "default_version": "v0.9.5",
   "added_at": "2026-12-08",
   "license": "Apache-2.0",

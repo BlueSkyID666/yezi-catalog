@@ -9,7 +9,7 @@
   "description_en": "LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["daily_stock_analysis", "zhulinsen/daily_stock_analysis"],
+  "aliases": ["daily_stock_analysis"],
   "default_version": "v3.34.0",
   "added_at": "2026-11-11",
   "license": "MIT",

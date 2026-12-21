@@ -9,7 +9,7 @@
   "description_en": "The best way to control Claude Code, Codex and more from any computer or phone",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["t3code", "pingdotgg/t3code"],
+  "aliases": ["t3code"],
   "default_version": "v0.1.9",
   "added_at": "2026-11-11",
   "license": "MIT",

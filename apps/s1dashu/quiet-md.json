@@ -9,7 +9,7 @@
   "description_en": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
   "category": "office",
   "category_name": "办公协同",
-  "aliases": ["quiet-md", "s1dashu/quiet-md"],
+  "aliases": ["quiet-md"],
   "default_version": "v0.2.3",
   "added_at": "2026-12-08",
   "license": "MIT",

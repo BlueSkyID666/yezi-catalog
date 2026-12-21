@@ -9,7 +9,7 @@
   "description_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["magnitude", "magnitudedev/magnitude"],
+  "aliases": ["magnitude"],
   "default_version": "@magnitudedev/cli@0.3.28",
   "added_at": "2026-12-12",
   "license": "Apache-2.0",

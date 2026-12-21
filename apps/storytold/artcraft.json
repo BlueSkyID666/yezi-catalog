@@ -9,7 +9,7 @@
   "description_en": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers.",
   "category": "media",
   "category_name": "影音播放",
-  "aliases": ["artcraft", "storytold/artcraft"],
+  "aliases": ["artcraft"],
   "default_version": "artcraft-v0.41.1",
   "added_at": "2026-11-15",
   "license": "Apache-2.0",

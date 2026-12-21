@@ -9,7 +9,7 @@
   "description_en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["pi", "earendil-works/pi"],
+  "aliases": ["pi"],
   "default_version": "v1.5.2",
   "added_at": "2026-11-15",
   "license": "MIT",

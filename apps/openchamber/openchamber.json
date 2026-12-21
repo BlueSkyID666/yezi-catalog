@@ -9,7 +9,7 @@
   "description_en": "Agentic Development Environment based on OpenCode AI agent",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["openchamber", "openchamber/openchamber"],
+  "aliases": ["openchamber"],
   "default_version": "v2.7.1",
   "added_at": "2026-11-15",
   "license": "MIT",

@@ -9,7 +9,7 @@
   "description_en": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["orca", "stablyai/orca"],
+  "aliases": ["orca"],
   "default_version": "v1.4.259",
   "added_at": "2026-10-20",
   "license": "MIT",

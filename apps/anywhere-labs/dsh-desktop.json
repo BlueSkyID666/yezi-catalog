@@ -9,7 +9,7 @@
   "description_en": "A modern desktop solution built for the DeepSeek Harness (DSH) plugin ecosystem. Everything is a plugin — the desktop itself is a plugin too.",
   "category": "dev",
   "category_name": "开发编程",
-  "aliases": ["dsh-desktop", "anywhere-labs/dsh-desktop"],
+  "aliases": ["dsh-desktop"],
   "default_version": "v2.0.23-next",
   "added_at": "2026-11-11",
   "license": "MIT",

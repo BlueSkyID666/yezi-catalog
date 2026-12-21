@@ -156,7 +156,7 @@ test('normalizeItem 字段顺序与 catalog.json 磁盘顺序一致', () => {
       description_en: 'Local voice cloning',
       category: 'media',
       icon: 'https://example.com/icon.png',
-      aliases: ['voice', 'voice', ''],
+      aliases: ['voice', ' Voice ', ' DEBPALASH/VoiceStudio ', ''],
       homepage: 'voicestudio.sh',
     },
     '2026-10-21',
