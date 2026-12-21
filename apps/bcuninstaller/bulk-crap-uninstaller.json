@@ -19,7 +19,7 @@
   "homepage": "https://www.bcuninstaller.com/",
   "platforms": ["windows"],
   "identifiers": {
-    "windows": ["BCUninstaller.exe"],
+    "windows": ["BCUninstaller.exe", "Bulk-Crap-Uninstaller.exe"],
     "linux": [],
     "macos": [],
     "android": [],
