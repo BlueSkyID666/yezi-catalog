@@ -19,7 +19,7 @@
   "homepage": "https://notesnook.com/",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["notesnook_win.exe"],
+    "windows": ["Notesnook.exe"],
     "linux": ["notesnook"],
     "macos": ["notesnook.app"],
     "android": [],

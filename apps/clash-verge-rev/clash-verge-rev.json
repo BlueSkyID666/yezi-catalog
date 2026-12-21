@@ -17,6 +17,7 @@
   "forks": 11405,
   "is_verified": true,
   "homepage": "https://clash-verge-rev.github.io",
+  "install_dirs": ["Clash Verge", "clash-verge-rev", "Clash Verge Rev"],
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
     "windows": ["Clash Verge.exe"],

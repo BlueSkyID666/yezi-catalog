@@ -19,7 +19,7 @@
   "homepage": "https://monokle.io",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["Monokle-win.exe"],
+    "windows": ["Monokle.exe"],
     "linux": ["monokle"],
     "macos": ["monokle.app"],
     "android": [],

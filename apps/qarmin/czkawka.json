@@ -19,7 +19,7 @@
   "homepage": "https://github.com/qarmin/czkawka",
   "platforms": ["windows", "macos", "linux", "android"],
   "identifiers": {
-    "windows": ["windows_czkawka_cli.exe"],
+    "windows": ["czkawka_gui.exe"],
     "linux": ["czkawka"],
     "macos": ["czkawka.app"],
     "android": ["org.czkawka"],

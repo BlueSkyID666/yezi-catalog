@@ -19,7 +19,7 @@
   "homepage": "https://www.openra.net",
   "platforms": ["windows", "macos", "linux"],
   "identifiers": {
-    "windows": ["OpenRA-release.exe"],
+    "windows": ["RedAlert.exe", "TiberianDawn.exe", "Dune2000.exe"],
     "linux": ["openra"],
     "macos": ["OpenRA.app"],
     "android": [],

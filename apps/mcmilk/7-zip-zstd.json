@@ -17,6 +17,7 @@
   "forks": 420,
   "is_verified": true,
   "homepage": "https://www.7-zip.org",
+  "install_dirs": ["7-Zip-Zstandard", "7-Zip-zstd"],
   "publishers": ["Igor Pavlov"],
   "platforms": ["windows", "linux"],
   "identifiers": {
