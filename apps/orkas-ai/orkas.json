@@ -1,0 +1,28 @@
+{
+  "id": "orkas-ai/orkas",
+  "name": "Orkas",
+  "owner": "Orkas-AI",
+  "repo": "Orkas",
+  "icon": "https://raw.githubusercontent.com/Orkas-AI/Orkas/c63cee2780026d5d4e65095e54c0c3dd67eab773/src/resources/icons/logo.png",
+  "icon_bg": "#ffffff",
+  "description": "面向日常办公的开源桌面工作台，围绕本地项目资料协调 AI 智能体，生成可编辑的报告和演示文稿。",
+  "description_en": "Orkas is an open-source (MIT), local-first multi-agent desktop app — an AI assistant that works as a team.",
+  "category": "office",
+  "category_name": "办公协同",
+  "aliases": ["orkas", "ai 桌面工作台"],
+  "default_version": "v2026.12.11",
+  "added_at": "2026-12-22",
+  "license": "MIT",
+  "stars": 6462,
+  "forks": 432,
+  "is_verified": true,
+  "homepage": "https://orkas.ai/",
+  "platforms": ["windows", "macos"],
+  "identifiers": {
+    "windows": ["Orkas.exe"],
+    "linux": [],
+    "macos": ["Orkas.app"],
+    "android": [],
+    "ios": []
+  }
+}
